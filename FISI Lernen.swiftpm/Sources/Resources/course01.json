@@ -1,0 +1,1006 @@
+{
+  "id": 1,
+  "title": "IT- und Computergrundlagen",
+  "sections": [
+    {
+      "id": 1,
+      "title": "Was IT ist und was ein Computer macht",
+      "text": "Lernabschnitt 1: Was IT ist und was ein Computer\nmacht\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nIT steht für Informationstechnik. Damit sind technische Möglichkeiten gemeint,\nInformationen mit Geräten und Programmen zu verarbeiten. Ein Computer ist ein\nGerät, das Daten entgegennimmt, nach Regeln verarbeitet und Ergebnisse ausgeben\nkann. Damit ein Computer sinnvoll arbeitet, erhält er passende Anweisungen. Man\nmuss dafür nicht wissen, wie jedes Bauteil im Inneren funktioniert.\n\nGrundbegriffe\nIT: die Kurzform für Informationstechnik.\n\nInformation: eine Mitteilung oder ein Inhalt, den man verstehen oder nutzen kann.\n\nDaten: Informationen in einer Form, die ein Computer bearbeiten kann.\n\nComputer: ein Gerät, das Daten annimmt, verarbeitet und Ergebnisse ausgibt.\n\nEingabe: Daten oder Befehle, die an den Computer gegeben werden.\n\nAusgabe: ein Ergebnis, das der Computer bereitstellt.\n\nSo hängen die Begriffe zusammen\nBeim Schreiben eines kurzen Textes gibst du Buchstaben ein. Der Computer\nverarbeitet die Eingabe und zeigt den Text an. Auch eine Rechnung funktioniert so:\nZahlen werden eingegeben, der Computer verarbeitet sie nach einer Regel und zeigt\ndas Ergebnis. Die gleichen Grundschritte können bei sehr verschiedenen Aufgaben\nvorkommen. Es ist hilfreich, Eingabe, Verarbeitung und Ausgabe getrennt zu\nbetrachten. So kannst du in einfachen Worten erklären, was ein Computer tut.\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 1,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „IT“ richtig? Kreuze genau ein\nKästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) eine Mitteilung oder ein Inhalt, den man verstehen oder nutzen kann"
+            },
+            {
+              "id": "B",
+              "label": "B) die Kurzform für Informationstechnik"
+            },
+            {
+              "id": "C",
+              "label": "C) ein Gerät, das Daten annimmt, verarbeitet und Ergebnisse ausgibt"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "B"
+          ],
+          "solution": "Richtig: B) die Kurzform für Informationstechnik\n\nBegründung: Das ist die im Text erklärte Bedeutung von IT."
+        },
+        {
+          "id": 2,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Ein Computer kann ohne jede Eingabe oder Anweisung immer wissen, was du möchtest."
+            },
+            {
+              "id": "B",
+              "label": "B) Ein Computer kann Daten verarbeiten."
+            },
+            {
+              "id": "C",
+              "label": "C) Ausgabe bedeutet ausschließlich, einen Befehl einzugeben."
+            },
+            {
+              "id": "D",
+              "label": "D) IT ist die Abkürzung für Informationstechnik."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "B",
+            "D"
+          ],
+          "solution": "Richtig sind: B) Ein Computer kann Daten verarbeiten. / D) IT ist die Abkürzung für\nInformationstechnik.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 3,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "IT bedeutet: die Kurzform für Informationstechnik.",
+            "Information bedeutet: ein Gerät, das Daten annimmt, verarbeitet und Ergebnisse ausgibt.",
+            "Eingabe bedeutet: Daten oder Befehle, die an den Computer gegeben werden.",
+            "Computer bedeutet: Informationen in einer Form, die ein Computer bearbeiten kann."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: IT bedeutet: die Kurzform für Informationstechnik.\n\n2. Falsch: Information bedeutet: ein Gerät, das Daten annimmt, verarbeitet und Ergebnisse\nausgibt.\n\n3. Richtig: Eingabe bedeutet: Daten oder Befehle, die an den Computer gegeben werden.\n\n4. Falsch: Computer bedeutet: Informationen in einer Form, die ein Computer bearbeiten\nkann.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 4,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "IT",
+              "label": "IT"
+            },
+            {
+              "id": "Information",
+              "label": "Information"
+            },
+            {
+              "id": "Daten",
+              "label": "Daten"
+            },
+            {
+              "id": "Computer",
+              "label": "Computer"
+            },
+            {
+              "id": "Eingabe",
+              "label": "Eingabe"
+            },
+            {
+              "id": "Ausgabe",
+              "label": "Ausgabe"
+            }
+          ],
+          "items": [
+            "… - Begriff für: Informationen in einer Form, die ein Computer bearbeiten kann",
+            "… - Begriff für: Daten oder Befehle, die an den Computer gegeben werden",
+            "… - Begriff für: eine Mitteilung oder ein Inhalt, den man verstehen oder nutzen kann",
+            "… - Begriff für: ein Ergebnis, das der Computer bereitstellt"
+          ],
+          "answers": [
+            "Daten",
+            "Eingabe",
+            "Information",
+            "Ausgabe"
+          ],
+          "solution": "Einzutragen sind: 1. Daten; 2. Eingabe; 3. Information; 4. Ausgabe.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 5,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) ein Gerät, das Daten annimmt, verarbeitet und Ergebnisse ausgibt"
+            },
+            {
+              "id": "B",
+              "label": "B) die Kurzform für Informationstechnik"
+            },
+            {
+              "id": "C",
+              "label": "C) ein Ergebnis, das der Computer bereitstellt"
+            },
+            {
+              "id": "D",
+              "label": "D) eine Mitteilung oder ein Inhalt, den man verstehen oder nutzen kann"
+            }
+          ],
+          "items": [
+            "IT: …",
+            "Information: …",
+            "Computer: …",
+            "Ausgabe: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: IT - die Kurzform für Informationstechnik; Information - eine Mitteilung oder ein\nInhalt, den man verstehen oder nutzen kann; Computer - ein Gerät, das Daten annimmt, verarbeitet\nund Ergebnisse ausgibt; Ausgabe - ein Ergebnis, das der Computer bereitstellt.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 6,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Erkläre mit eigenen Worten, was IT bedeutet. (3 Punkte)\n\nb) Beschreibe die drei Grundschritte bei der Arbeit eines Computers. (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Erkläre mit eigenen Worten, was IT bedeutet.\n\nMusterantwort: IT bedeutet Informationstechnik. Dazu gehört, dass Geräte und Programme\nInformationen bearbeiten.\n\nb) Beschreibe die drei Grundschritte bei der Arbeit eines Computers.\n\nMusterantwort: Zuerst erfolgt eine Eingabe, dann verarbeitet der Computer die Daten,\nanschließend erfolgt eine Ausgabe.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 7,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: Du tippst die Zahlen 4 und 5 ein. Auf dem Bildschirm erscheint nach einer\nRechnung die Zahl 9.\n\na) Was ist in diesem Beispiel die Eingabe? (4 Punkte)\n\nb) Was ist die Ausgabe, und was passiert dazwischen? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: Du tippst die Zahlen 4 und 5 ein. Auf dem Bildschirm erscheint nach einer\nRechnung die Zahl 9.\n\na) Was ist in diesem Beispiel die Eingabe?\n\nMusterantwort: Die Zahlen 4 und 5 sowie der Rechenbefehl werden eingegeben.\n\nb) Was ist die Ausgabe, und was passiert dazwischen?\n\nMusterantwort: Die Ausgabe ist 9. Dazwischen verarbeitet der Computer die eingegebenen\nDaten nach der Rechenregel.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    },
+    {
+      "id": 2,
+      "title": "Hardware und Software unterscheiden",
+      "text": "Lernabschnitt 2: Hardware und Software\nunterscheiden\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nEin Computer besteht nicht nur aus sichtbaren Teilen. Für die Arbeit sind sowohl\nGeräte als auch Programme wichtig. Hardware heißt die Gesamtheit der körperlichen\nTeile, die du anfassen kannst. Software sind Programme und Anweisungen, die auf\nder Hardware ausgeführt werden. Die Begriffe beschreiben also zwei verschiedene\nSeiten eines Computers.\n\nGrundbegriffe\nHardware: alle anfassbaren Teile eines Computers.\n\nSoftware: Programme und Anweisungen für den Computer.\n\nBildschirm: Hardware, auf der Ergebnisse sichtbar werden.\n\nTastatur: Hardware zum Eingeben von Zeichen.\n\nProgramm: Software mit Anweisungen für eine bestimmte Aufgabe.\n\nZusammenspiel: Hardware und Software arbeiten gemeinsam an einer Aufgabe.\n\nSo hängen die Begriffe zusammen\nWenn du mit einem Programm einen Brief schreibst, ist das Schreibprogramm\nSoftware. Die Tastatur, mit der du tippst, ist Hardware. Der Bildschirm, auf dem du\nden Brief siehst, ist ebenfalls Hardware. Hardware ohne geeignete Software kann\nviele gewünschte Aufgaben nicht erledigen. Ein Programm wiederum braucht ein\nGerät, auf dem es ausgeführt wird. Deshalb ist die Unterscheidung wichtig, aber die\nZusammenarbeit genauso wichtig. Frage dich bei einem Beispiel immer zuerst: Ist es\nein Gegenstand oder eine Folge von Anweisungen?\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 8,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „Software“ richtig? Kreuze genau ein\nKästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Software mit Anweisungen für eine bestimmte Aufgabe"
+            },
+            {
+              "id": "B",
+              "label": "B) Hardware, auf der Ergebnisse sichtbar werden"
+            },
+            {
+              "id": "C",
+              "label": "C) Programme und Anweisungen für den Computer"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "C"
+          ],
+          "solution": "Richtig: C) Programme und Anweisungen für den Computer\n\nBegründung: Das ist die im Text erklärte Bedeutung von Software."
+        },
+        {
+          "id": 9,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Eine Tastatur gehört zur Hardware."
+            },
+            {
+              "id": "B",
+              "label": "B) Ein Schreibprogramm ist Software."
+            },
+            {
+              "id": "C",
+              "label": "C) Software muss immer ein anfassbarer Gegenstand sein."
+            },
+            {
+              "id": "D",
+              "label": "D) Ein Bildschirm ist ein Programm."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "A",
+            "B"
+          ],
+          "solution": "Richtig sind: A) Eine Tastatur gehört zur Hardware. / B) Ein Schreibprogramm ist Software.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 10,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "Hardware bedeutet: alle anfassbaren Teile eines Computers.",
+            "Software bedeutet: Hardware zum Eingeben von Zeichen.",
+            "Programm bedeutet: Software mit Anweisungen für eine bestimmte Aufgabe.",
+            "Tastatur bedeutet: Hardware, auf der Ergebnisse sichtbar werden."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: Hardware bedeutet: alle anfassbaren Teile eines Computers.\n\n2. Falsch: Software bedeutet: Hardware zum Eingeben von Zeichen.\n\n3. Richtig: Programm bedeutet: Software mit Anweisungen für eine bestimmte Aufgabe.\n\n4. Falsch: Tastatur bedeutet: Hardware, auf der Ergebnisse sichtbar werden.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 11,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "Hardware",
+              "label": "Hardware"
+            },
+            {
+              "id": "Software",
+              "label": "Software"
+            },
+            {
+              "id": "Bildschirm",
+              "label": "Bildschirm"
+            },
+            {
+              "id": "Tastatur",
+              "label": "Tastatur"
+            },
+            {
+              "id": "Programm",
+              "label": "Programm"
+            },
+            {
+              "id": "Zusammenspiel",
+              "label": "Zusammenspiel"
+            }
+          ],
+          "items": [
+            "… - Begriff für: Hardware, auf der Ergebnisse sichtbar werden",
+            "… - Begriff für: Software mit Anweisungen für eine bestimmte Aufgabe",
+            "… - Begriff für: Programme und Anweisungen für den Computer",
+            "… - Begriff für: Hardware und Software arbeiten gemeinsam an einer Aufgabe"
+          ],
+          "answers": [
+            "Bildschirm",
+            "Programm",
+            "Software",
+            "Zusammenspiel"
+          ],
+          "solution": "Einzutragen sind: 1. Bildschirm; 2. Programm; 3. Software; 4. Zusammenspiel.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 12,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Hardware zum Eingeben von Zeichen"
+            },
+            {
+              "id": "B",
+              "label": "B) alle anfassbaren Teile eines Computers"
+            },
+            {
+              "id": "C",
+              "label": "C) Hardware und Software arbeiten gemeinsam an einer Aufgabe"
+            },
+            {
+              "id": "D",
+              "label": "D) Programme und Anweisungen für den Computer"
+            }
+          ],
+          "items": [
+            "Hardware: …",
+            "Software: …",
+            "Tastatur: …",
+            "Zusammenspiel: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: Hardware - alle anfassbaren Teile eines Computers; Software - Programme und\nAnweisungen für den Computer; Tastatur - Hardware zum Eingeben von Zeichen; Zusammenspiel -\nHardware und Software arbeiten gemeinsam an einer Aufgabe.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 13,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Woran erkennst du den Unterschied zwischen Hardware und Software? (3 Punkte)\n\nb) Erkläre, warum beide für die Arbeit am Computer zusammengehören. (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Woran erkennst du den Unterschied zwischen Hardware und Software?\n\nMusterantwort: Hardware ist anfassbar; Software besteht aus Programmen\nbeziehungsweise Anweisungen.\n\nb) Erkläre, warum beide für die Arbeit am Computer zusammengehören.\n\nMusterantwort: Das Programm gibt vor, was getan werden soll. Die Hardware führt die\nArbeit aus und zeigt beispielsweise ein Ergebnis.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 14,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: Du schreibst am Computer eine kurze Nachricht mit einer Tastatur und\neinem Schreibprogramm.\n\na) Nenne zwei Hardwareteile aus der Situation. (4 Punkte)\n\nb) Was ist die Software in dieser Situation? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: Du schreibst am Computer eine kurze Nachricht mit einer Tastatur und einem\nSchreibprogramm.\n\na) Nenne zwei Hardwareteile aus der Situation.\n\nMusterantwort: Tastatur und Computer; auch der Bildschirm ist ein passendes\nHardwarebeispiel.\n\nb) Was ist die Software in dieser Situation?\n\nMusterantwort: Das Schreibprogramm ist die Software, in dem die Nachricht entsteht.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    },
+    {
+      "id": 3,
+      "title": "Eingabe- und Ausgabegeräte",
+      "text": "Lernabschnitt 3: Eingabe- und Ausgabegeräte\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nEin Computer kann mit verschiedenen Geräten verbunden sein. Manche Geräte helfen\ndir, Informationen oder Befehle einzugeben. Andere zeigen oder liefern dir\nErgebnisse. Ein Eingabegerät sendet Informationen zum Computer. Ein Ausgabegerät\ngibt Ergebnisse des Computers wieder. Um die Richtung zu erkennen, frage: Geht die\nInformation zum Computer oder vom Computer zum Menschen?\n\nGrundbegriffe\nEingabegerät: ein Gerät, mit dem Daten zum Computer gelangen.\n\nAusgabegerät: ein Gerät, das Ergebnisse des Computers wiedergibt.\n\nMaus: ein Eingabegerät zur Auswahl und Steuerung.\n\nTastatur: ein Eingabegerät für Zeichen und Befehle.\n\nMonitor: ein Ausgabegerät, das Bilder und Texte zeigt.\n\nDrucker: ein Ausgabegerät, das Ergebnisse auf Papier ausgibt.\n\nSo hängen die Begriffe zusammen\nMit der Maus wählst du zum Beispiel eine Schaltfläche aus. Mit der Tastatur schreibst\ndu einen Satz. Beides sind Eingaben. Sobald der Satz auf dem Monitor erscheint,\nsiehst du eine Ausgabe. Wenn du ihn auf Papier benötigst, kann ein Drucker die\nAusgabe übernehmen. Ein Gerät lässt sich deshalb nach seiner Aufgabe einordnen. Es\nhilft, mehrere Geräte in einer konkreten Handlung zu betrachten: erst die Eingabe,\ndann die Ausgabe. Die Unterscheidung beschreibt nicht den Preis oder die Größe\neines Geräts, sondern die Richtung seiner Informationen.\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 15,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „Maus“ richtig? Kreuze genau ein\nKästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) ein Eingabegerät zur Auswahl und Steuerung"
+            },
+            {
+              "id": "B",
+              "label": "B) ein Ausgabegerät, das Ergebnisse auf Papier ausgibt"
+            },
+            {
+              "id": "C",
+              "label": "C) ein Eingabegerät für Zeichen und Befehle"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "A"
+          ],
+          "solution": "Richtig: A) ein Eingabegerät zur Auswahl und Steuerung\n\nBegründung: Das ist die im Text erklärte Bedeutung von Maus."
+        },
+        {
+          "id": 16,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Eine Tastatur zeigt ausschließlich Ergebnisse an."
+            },
+            {
+              "id": "B",
+              "label": "B) Ein Drucker ist normalerweise ein Eingabegerät."
+            },
+            {
+              "id": "C",
+              "label": "C) Mit einer Maus kannst du Eingaben machen."
+            },
+            {
+              "id": "D",
+              "label": "D) Ein Monitor dient normalerweise der Ausgabe."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "C",
+            "D"
+          ],
+          "solution": "Richtig sind: C) Mit einer Maus kannst du Eingaben machen. / D) Ein Monitor dient\nnormalerweise der Ausgabe.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 17,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "Eingabegerät bedeutet: ein Gerät, mit dem Daten zum Computer gelangen.",
+            "Ausgabegerät bedeutet: ein Eingabegerät für Zeichen und Befehle.",
+            "Monitor bedeutet: ein Ausgabegerät, das Bilder und Texte zeigt.",
+            "Tastatur bedeutet: ein Eingabegerät zur Auswahl und Steuerung."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: Eingabegerät bedeutet: ein Gerät, mit dem Daten zum Computer gelangen.\n\n2. Falsch: Ausgabegerät bedeutet: ein Eingabegerät für Zeichen und Befehle.\n\n3. Richtig: Monitor bedeutet: ein Ausgabegerät, das Bilder und Texte zeigt.\n\n4. Falsch: Tastatur bedeutet: ein Eingabegerät zur Auswahl und Steuerung.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 18,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "Eingabegerät",
+              "label": "Eingabegerät"
+            },
+            {
+              "id": "Ausgabegerät",
+              "label": "Ausgabegerät"
+            },
+            {
+              "id": "Maus",
+              "label": "Maus"
+            },
+            {
+              "id": "Tastatur",
+              "label": "Tastatur"
+            },
+            {
+              "id": "Monitor",
+              "label": "Monitor"
+            },
+            {
+              "id": "Drucker",
+              "label": "Drucker"
+            }
+          ],
+          "items": [
+            "… - Begriff für: ein Eingabegerät zur Auswahl und Steuerung",
+            "… - Begriff für: ein Ausgabegerät, das Bilder und Texte zeigt",
+            "… - Begriff für: ein Gerät, das Ergebnisse des Computers wiedergibt",
+            "… - Begriff für: ein Ausgabegerät, das Ergebnisse auf Papier ausgibt"
+          ],
+          "answers": [
+            "Maus",
+            "Monitor",
+            "Ausgabegerät",
+            "Drucker"
+          ],
+          "solution": "Einzutragen sind: 1. Maus; 2. Monitor; 3. Ausgabegerät; 4. Drucker.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 19,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) ein Eingabegerät für Zeichen und Befehle"
+            },
+            {
+              "id": "B",
+              "label": "B) ein Gerät, mit dem Daten zum Computer gelangen"
+            },
+            {
+              "id": "C",
+              "label": "C) ein Ausgabegerät, das Ergebnisse auf Papier ausgibt"
+            },
+            {
+              "id": "D",
+              "label": "D) ein Gerät, das Ergebnisse des Computers wiedergibt"
+            }
+          ],
+          "items": [
+            "Eingabegerät: …",
+            "Ausgabegerät: …",
+            "Tastatur: …",
+            "Drucker: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: Eingabegerät - ein Gerät, mit dem Daten zum Computer gelangen; Ausgabegerät -\nein Gerät, das Ergebnisse des Computers wiedergibt; Tastatur - ein Eingabegerät für Zeichen und\nBefehle; Drucker - ein Ausgabegerät, das Ergebnisse auf Papier ausgibt.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 20,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Erkläre den Unterschied zwischen Eingabe- und Ausgabegeräten. (3 Punkte)\n\nb) Nenne zwei Eingabegeräte und zwei Ausgabegeräte. (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Erkläre den Unterschied zwischen Eingabe- und Ausgabegeräten.\n\nMusterantwort: Eingabegeräte liefern Daten oder Befehle an den Computer. Ausgabegeräte\nzeigen oder liefern Ergebnisse.\n\nb) Nenne zwei Eingabegeräte und zwei Ausgabegeräte.\n\nMusterantwort: Eingabe: Maus, Tastatur. Ausgabe: Monitor, Drucker.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 21,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: Du schreibst einen Satz und druckst ihn anschließend aus.\n\na) Welche Eingabe findet statt und mit welchem Gerät? (4 Punkte)\n\nb) Welche beiden Ausgaben sind möglich? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: Du schreibst einen Satz und druckst ihn anschließend aus.\n\na) Welche Eingabe findet statt und mit welchem Gerät?\n\nMusterantwort: Der Satz wird mit der Tastatur eingegeben.\n\nb) Welche beiden Ausgaben sind möglich?\n\nMusterantwort: Der Satz kann auf dem Monitor angezeigt und mit dem Drucker auf Papier\nausgegeben werden.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    },
+    {
+      "id": 4,
+      "title": "Computer im Alltag",
+      "text": "Lernabschnitt 4: Computer im Alltag\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nComputer unterstützen viele alltägliche Aufgaben. Du verwendest sie zum Schreiben,\nNachschlagen, Lernen oder zum Verwalten von Informationen. Ein Computer muss\ndabei nicht immer wie ein klassischer Schreibtisch-PC aussehen. Entscheidend ist,\ndass das Gerät Daten verarbeitet. Oft arbeiten Menschen mit den Ergebnissen und\nentscheiden anschließend selbst, was sie tun.\n\nGrundbegriffe\nAlltagsaufgabe: eine Tätigkeit, die im täglichen Leben vorkommt.\n\nTextverarbeitung: das Schreiben und Bearbeiten von Texten mit einem Programm.\n\nSuche: das gezielte Finden benötigter Informationen.\n\nLernen: das Üben und Verstehen neuer Inhalte.\n\nVerwaltung: das geordnete Bearbeiten von Informationen.\n\nErgebnis: das, was nach der Verarbeitung bereitsteht.\n\nSo hängen die Begriffe zusammen\nBeim Schreiben einer Einkaufsliste nutzt du Textverarbeitung. Beim Suchen nach\neiner Information gibst du eine Suchanfrage ein und liest das Ergebnis. Beim Lernen\nkönnen Fragen und eigene Antworten helfen, etwas zu wiederholen. Auch das Ordnen\nvon Notizen oder Dateien ist eine Form der Verwaltung. Bei allen Beispielen kannst du\ndie Aufgabe benennen, die Eingabe erkennen und das gewünschte Ergebnis\nbeschreiben. Der Computer hilft bei der Verarbeitung. Er nimmt dir jedoch nicht\nautomatisch jede Entscheidung ab: Du musst selbst prüfen, ob ein Ergebnis zu\ndeinem Ziel passt.\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 22,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „Lernen“ richtig? Kreuze genau ein\nKästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) das geordnete Bearbeiten von Informationen"
+            },
+            {
+              "id": "B",
+              "label": "B) eine Tätigkeit, die im täglichen Leben vorkommt"
+            },
+            {
+              "id": "C",
+              "label": "C) das Üben und Verstehen neuer Inhalte"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "C"
+          ],
+          "solution": "Richtig: C) das Üben und Verstehen neuer Inhalte\n\nBegründung: Das ist die im Text erklärte Bedeutung von Lernen."
+        },
+        {
+          "id": 23,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Mit Programmen lassen sich Texte bearbeiten."
+            },
+            {
+              "id": "B",
+              "label": "B) Wer einen Computer verwendet, muss nie selbst Ergebnisse prüfen."
+            },
+            {
+              "id": "C",
+              "label": "C) Computer können beim Lernen eingesetzt werden."
+            },
+            {
+              "id": "D",
+              "label": "D) Ein Computer ist ausschließlich zum Spielen geeignet."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "solution": "Richtig sind: A) Mit Programmen lassen sich Texte bearbeiten. / C) Computer können beim\nLernen eingesetzt werden.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 24,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "Alltagsaufgabe bedeutet: eine Tätigkeit, die im täglichen Leben vorkommt.",
+            "Textverarbeitung bedeutet: das Üben und Verstehen neuer Inhalte.",
+            "Verwaltung bedeutet: das geordnete Bearbeiten von Informationen.",
+            "Lernen bedeutet: das gezielte Finden benötigter Informationen."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: Alltagsaufgabe bedeutet: eine Tätigkeit, die im täglichen Leben vorkommt.\n\n2. Falsch: Textverarbeitung bedeutet: das Üben und Verstehen neuer Inhalte.\n\n3. Richtig: Verwaltung bedeutet: das geordnete Bearbeiten von Informationen.\n\n4. Falsch: Lernen bedeutet: das gezielte Finden benötigter Informationen.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 25,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "Alltagsaufgabe",
+              "label": "Alltagsaufgabe"
+            },
+            {
+              "id": "Textverarbeitung",
+              "label": "Textverarbeitung"
+            },
+            {
+              "id": "Suche",
+              "label": "Suche"
+            },
+            {
+              "id": "Lernen",
+              "label": "Lernen"
+            },
+            {
+              "id": "Verwaltung",
+              "label": "Verwaltung"
+            },
+            {
+              "id": "Ergebnis",
+              "label": "Ergebnis"
+            }
+          ],
+          "items": [
+            "… - Begriff für: das gezielte Finden benötigter Informationen",
+            "… - Begriff für: das geordnete Bearbeiten von Informationen",
+            "… - Begriff für: das Schreiben und Bearbeiten von Texten mit einem Programm",
+            "… - Begriff für: das, was nach der Verarbeitung bereitsteht"
+          ],
+          "answers": [
+            "Suche",
+            "Verwaltung",
+            "Textverarbeitung",
+            "Ergebnis"
+          ],
+          "solution": "Einzutragen sind: 1. Suche; 2. Verwaltung; 3. Textverarbeitung; 4. Ergebnis.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 26,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) das Üben und Verstehen neuer Inhalte"
+            },
+            {
+              "id": "B",
+              "label": "B) eine Tätigkeit, die im täglichen Leben vorkommt"
+            },
+            {
+              "id": "C",
+              "label": "C) das, was nach der Verarbeitung bereitsteht"
+            },
+            {
+              "id": "D",
+              "label": "D) das Schreiben und Bearbeiten von Texten mit einem Programm"
+            }
+          ],
+          "items": [
+            "Alltagsaufgabe: …",
+            "Textverarbeitung: …",
+            "Lernen: …",
+            "Ergebnis: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: Alltagsaufgabe - eine Tätigkeit, die im täglichen Leben vorkommt;\nTextverarbeitung - das Schreiben und Bearbeiten von Texten mit einem Programm; Lernen - das\nÜben und Verstehen neuer Inhalte; Ergebnis - das, was nach der Verarbeitung bereitsteht.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 27,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Beschreibe zwei sinnvolle Einsatzmöglichkeiten von Computern im Alltag. (3 Punkte)\n\nb) Warum solltest du Ergebnisse eines Computers trotzdem ansehen? (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Beschreibe zwei sinnvolle Einsatzmöglichkeiten von Computern im Alltag.\n\nMusterantwort: Zum Beispiel einen Brief schreiben und Lerninhalte üben; auch\nInformationen suchen oder Notizen verwalten passen.\n\nb) Warum solltest du Ergebnisse eines Computers trotzdem ansehen?\n\nMusterantwort: Der Computer liefert Ergebnisse, aber du musst entscheiden, ob sie zu\ndeiner Aufgabe passen.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 28,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: Du möchtest deine Lernnotizen sammeln, einen kurzen Text schreiben\nund ihn später lesen.\n\na) Bei welchen Tätigkeiten hilft dir der Computer? (4 Punkte)\n\nb) Was solltest du vor der Nutzung des Ergebnisses selbst überprüfen? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: Du möchtest deine Lernnotizen sammeln, einen kurzen Text schreiben und ihn\nspäter lesen.\n\na) Bei welchen Tätigkeiten hilft dir der Computer?\n\nMusterantwort: Er hilft, Notizen zu verwalten und den Text zu schreiben beziehungsweise zu\nbearbeiten.\n\nb) Was solltest du vor der Nutzung des Ergebnisses selbst überprüfen?\n\nMusterantwort: Ob die Notizen vollständig und der geschriebene Text für dein Ziel passend\nsind.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    },
+    {
+      "id": 5,
+      "title": "Beruf Fachinformatiker für Systemintegration",
+      "text": "Lernabschnitt 5: Beruf Fachinformatiker für\nSystemintegration\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nFachinformatikerinnen und Fachinformatiker für Systemintegration kümmern sich\ndarum, dass IT-Systeme in einer Arbeitsumgebung zuverlässig nutzbar sind. Dabei\nbeschäftigen sie sich mit Computern, ihren Programmen und der Verbindung\nzwischen Geräten. Sie richten Dinge ein, helfen bei Problemen und erklären Menschen\nverständlich, wie eine Lösung funktioniert. Sie arbeiten also sowohl mit Technik als\nauch mit Menschen.\n\nGrundbegriffe\nSystemintegration: das sinnvolle Zusammenbringen von IT-Geräten und\nProgrammen.\n\nEinrichtung: einen Computer oder ein System für die Nutzung vorbereiten.\n\nBetreuung: bei Fragen oder Problemen mit IT helfen.\n\nFehlersuche: eine Ursache für ein Problem Schritt für Schritt suchen.\n\nErklärung: einem Menschen eine technische Sache verständlich machen.\n\nZusammenarbeit: mit anderen Menschen eine Aufgabe lösen.\n\nSo hängen die Begriffe zusammen\nEin neuer Arbeitsplatz kann beispielsweise einen vorbereiteten Computer benötigen.\nBei einer einfachen Frage erklärt die Fachkraft die Bedienung. Wenn etwas nicht\nfunktioniert, ist eine geordnete Fehlersuche besser als wahlloses Ausprobieren.\nFachliche Aufgaben sind dabei nicht die einzigen Aufgaben: zuhören, Rückfragen\nstellen und Ergebnisse klar beschreiben gehören ebenfalls dazu. Anfänger müssen\ndafür noch keine komplizierten Systeme kennen. Wichtig ist zunächst, die\nGrundaufgaben des Berufs zu unterscheiden und zu verstehen, dass Technik so\neingerichtet werden soll, dass Menschen sie zuverlässig verwenden können.\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 29,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „Erklärung“ richtig? Kreuze genau ein\nKästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) einen Computer oder ein System für die Nutzung vorbereiten"
+            },
+            {
+              "id": "B",
+              "label": "B) einem Menschen eine technische Sache verständlich machen"
+            },
+            {
+              "id": "C",
+              "label": "C) mit anderen Menschen eine Aufgabe lösen"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "B"
+          ],
+          "solution": "Richtig: B) einem Menschen eine technische Sache verständlich machen\n\nBegründung: Das ist die im Text erklärte Bedeutung von Erklärung."
+        },
+        {
+          "id": 30,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Bei der Systemintegration gehört Hilfe bei IT-Problemen zum Beruf."
+            },
+            {
+              "id": "B",
+              "label": "B) Ein Fachinformatiker muss nie mit anderen Menschen zusammenarbeiten."
+            },
+            {
+              "id": "C",
+              "label": "C) Verständliche Erklärungen sind bei der IT-Betreuung wichtig."
+            },
+            {
+              "id": "D",
+              "label": "D) Systemintegration bedeutet, ausschließlich Geräte zu verkaufen."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "solution": "Richtig sind: A) Bei der Systemintegration gehört Hilfe bei IT-Problemen zum Beruf. / C)\nVerständliche Erklärungen sind bei der IT-Betreuung wichtig.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 31,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "Systemintegration bedeutet: das sinnvolle Zusammenbringen von IT-Geräten und Programmen.",
+            "Einrichtung bedeutet: eine Ursache für ein Problem Schritt für Schritt suchen.",
+            "Erklärung bedeutet: einem Menschen eine technische Sache verständlich machen.",
+            "Fehlersuche bedeutet: bei Fragen oder Problemen mit IT helfen."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: Systemintegration bedeutet: das sinnvolle Zusammenbringen von IT-Geräten und\nProgrammen.\n\n2. Falsch: Einrichtung bedeutet: eine Ursache für ein Problem Schritt für Schritt suchen.\n\n3. Richtig: Erklärung bedeutet: einem Menschen eine technische Sache verständlich\nmachen.\n\n4. Falsch: Fehlersuche bedeutet: bei Fragen oder Problemen mit IT helfen.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 32,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "Systemintegration",
+              "label": "Systemintegration"
+            },
+            {
+              "id": "Einrichtung",
+              "label": "Einrichtung"
+            },
+            {
+              "id": "Betreuung",
+              "label": "Betreuung"
+            },
+            {
+              "id": "Fehlersuche",
+              "label": "Fehlersuche"
+            },
+            {
+              "id": "Erklärung",
+              "label": "Erklärung"
+            },
+            {
+              "id": "Zusammenarbeit",
+              "label": "Zusammenarbeit"
+            }
+          ],
+          "items": [
+            "… - Begriff für: bei Fragen oder Problemen mit IT helfen",
+            "… - Begriff für: einem Menschen eine technische Sache verständlich machen",
+            "… - Begriff für: einen Computer oder ein System für die Nutzung vorbereiten",
+            "… - Begriff für: mit anderen Menschen eine Aufgabe lösen"
+          ],
+          "answers": [
+            "Betreuung",
+            "Erklärung",
+            "Einrichtung",
+            "Zusammenarbeit"
+          ],
+          "solution": "Einzutragen sind: 1. Betreuung; 2. Erklärung; 3. Einrichtung; 4. Zusammenarbeit.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 33,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) eine Ursache für ein Problem Schritt für Schritt suchen"
+            },
+            {
+              "id": "B",
+              "label": "B) das sinnvolle Zusammenbringen von IT-Geräten und Programmen"
+            },
+            {
+              "id": "C",
+              "label": "C) mit anderen Menschen eine Aufgabe lösen"
+            },
+            {
+              "id": "D",
+              "label": "D) einen Computer oder ein System für die Nutzung vorbereiten"
+            }
+          ],
+          "items": [
+            "Systemintegration: …",
+            "Einrichtung: …",
+            "Fehlersuche: …",
+            "Zusammenarbeit: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: Systemintegration - das sinnvolle Zusammenbringen von IT-Geräten und\nProgrammen; Einrichtung - einen Computer oder ein System für die Nutzung vorbereiten;\nFehlersuche - eine Ursache für ein Problem Schritt für Schritt suchen; Zusammenarbeit - mit\nanderen Menschen eine Aufgabe lösen.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 34,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Nenne drei typische Tätigkeiten im Bereich Systemintegration. (3 Punkte)\n\nb) Warum ist eine verständliche Erklärung Teil der Arbeit? (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Nenne drei typische Tätigkeiten im Bereich Systemintegration.\n\nMusterantwort: Zum Beispiel IT einrichten, Fragen beantworten und bei Fehlern\nsystematisch nach einer Ursache suchen.\n\nb) Warum ist eine verständliche Erklärung Teil der Arbeit?\n\nMusterantwort: Die nutzenden Menschen sollen verstehen, was passiert und wie sie mit der\nTechnik umgehen können.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 35,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: In einem Büro startet ein Computer nicht wie erwartet. Eine Mitarbeiterin\nbittet um Hilfe.\n\na) Welche Aufgabe kann die IT-Fachkraft übernehmen? (4 Punkte)\n\nb) Wie sollte die Fachkraft mit der Mitarbeiterin sprechen? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: In einem Büro startet ein Computer nicht wie erwartet. Eine Mitarbeiterin bittet\num Hilfe.\n\na) Welche Aufgabe kann die IT-Fachkraft übernehmen?\n\nMusterantwort: Sie kann gezielt nach der Fehlerursache suchen und bei der Behebung\nunterstützen.\n\nb) Wie sollte die Fachkraft mit der Mitarbeiterin sprechen?\n\nMusterantwort: Ruhig zuhören, Fragen stellen und die nächsten Schritte einfach und\nverständlich erklären.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    }
+  ]
+}

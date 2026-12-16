@@ -1,0 +1,801 @@
+{
+  "id": 5,
+  "title": "Grundlagen wiederholen",
+  "sections": [
+    {
+      "id": 1,
+      "title": "Computer und Geräte",
+      "text": "Hardware sind die Teile eines Computers, die du anfassen kannst. Software sind Programme. Mit der Tastatur gibst du Daten ein. Der Bildschirm zeigt Informationen an. Ein Drucker gibt Informationen auf Papier aus. Eine SSD speichert Dateien dauerhaft. Der Arbeitsspeicher (RAM) hält Daten vorübergehend bereit, während Programme laufen.\n\nBeispiel\nWenn du einen Text schreibst, benutzt du die Tastatur (Eingabe), ein Schreibprogramm (Software) und den Bildschirm (Ausgabe).",
+      "questions": [
+        {
+          "id": 1,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was ist Hardware?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Ein Browser"
+            },
+            {
+              "id": "1",
+              "label": "Eine Tastatur"
+            },
+            {
+              "id": "2",
+              "label": "Eine Textdatei"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "1"
+          ],
+          "solution": "Eine Tastatur ist ein physisches Gerät."
+        },
+        {
+          "id": 2,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Welches Gerät dient zur Ausgabe?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Bildschirm"
+            },
+            {
+              "id": "1",
+              "label": "Maus"
+            },
+            {
+              "id": "2",
+              "label": "Tastatur"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "0"
+          ],
+          "solution": "Der Bildschirm zeigt Informationen an."
+        },
+        {
+          "id": 3,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was ist Software?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Ein Netzwerkkabel"
+            },
+            {
+              "id": "1",
+              "label": "Eine SSD"
+            },
+            {
+              "id": "2",
+              "label": "Ein Schreibprogramm"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "2"
+          ],
+          "solution": "Programme gehören zur Software."
+        },
+        {
+          "id": 4,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Wo bleiben Dateien nach dem Ausschalten gespeichert?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Auf der SSD"
+            },
+            {
+              "id": "1",
+              "label": "Nur im RAM"
+            },
+            {
+              "id": "2",
+              "label": "Auf der Tastatur"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "0"
+          ],
+          "solution": "Die SSD speichert Daten dauerhaft."
+        },
+        {
+          "id": 5,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Wofür ist RAM da?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Zum Drucken"
+            },
+            {
+              "id": "1",
+              "label": "Zum vorübergehenden Bereithalten von Daten"
+            },
+            {
+              "id": "2",
+              "label": "Zum Anzeigen von Bildern auf Papier"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "1"
+          ],
+          "solution": "Der RAM hält Arbeitsdaten vorübergehend bereit."
+        }
+      ],
+      "math": [
+        {
+          "id": 1,
+          "prompt": "7 + 8",
+          "answer": 15
+        },
+        {
+          "id": 2,
+          "prompt": "20 − 6",
+          "answer": 14
+        },
+        {
+          "id": 3,
+          "prompt": "3 × 4",
+          "answer": 12
+        },
+        {
+          "id": 4,
+          "prompt": "18 ÷ 3",
+          "answer": 6
+        },
+        {
+          "id": 5,
+          "prompt": "10 + 12",
+          "answer": 22
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Dateien und Ordner",
+      "text": "Eine Datei enthält Informationen, zum Beispiel Text oder Bilder. Ordner helfen beim Sortieren von Dateien. Eine Dateiendung wie .pdf, .jpg oder .txt gibt einen Hinweis auf den Dateityp. Kopieren erzeugt eine weitere Datei am Zielort; das Original bleibt erhalten. Verschieben bringt eine Datei an einen anderen Ort. Beim Löschen kann eine Datei verloren gehen.\n\nBeispiel\nDu kopierst bericht.pdf in einen Sicherungsordner. Die ursprüngliche Datei bleibt im ersten Ordner.",
+      "questions": [
+        {
+          "id": 6,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Wozu dienen Ordner?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Zum Sortieren"
+            },
+            {
+              "id": "1",
+              "label": "Zum Laden des Akkus"
+            },
+            {
+              "id": "2",
+              "label": "Zum Drucken"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "0"
+          ],
+          "solution": "Ordner helfen beim Organisieren von Dateien."
+        },
+        {
+          "id": 7,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Welche Endung gehört typischerweise zu einer PDF-Datei?",
+          "options": [
+            {
+              "id": "0",
+              "label": ".jpg"
+            },
+            {
+              "id": "1",
+              "label": ".pdf"
+            },
+            {
+              "id": "2",
+              "label": ".txt"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "1"
+          ],
+          "solution": ".pdf kennzeichnet PDF-Dateien."
+        },
+        {
+          "id": 8,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was passiert beim Kopieren in einen anderen Ordner?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Die Originaldatei wird immer gelöscht"
+            },
+            {
+              "id": "1",
+              "label": "Der Bildschirm wird ausgeschaltet"
+            },
+            {
+              "id": "2",
+              "label": "Das Original bleibt erhalten"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "2"
+          ],
+          "solution": "Kopieren erzeugt eine weitere Datei."
+        },
+        {
+          "id": 9,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was bedeutet Verschieben?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Die Datei wechselt den Ort"
+            },
+            {
+              "id": "1",
+              "label": "Die Datei wird immer umbenannt"
+            },
+            {
+              "id": "2",
+              "label": "Die Datei wird gedruckt"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "0"
+          ],
+          "solution": "Beim Verschieben wechselt die Datei den Speicherort."
+        },
+        {
+          "id": 10,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was ist eine sinnvolle Handlung vor dem Löschen wichtiger Dateien?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Computer ausschalten"
+            },
+            {
+              "id": "1",
+              "label": "Eine Sicherung erstellen"
+            },
+            {
+              "id": "2",
+              "label": "Den Monitor abziehen"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "1"
+          ],
+          "solution": "Eine Sicherung kann vor Datenverlust schützen."
+        }
+      ],
+      "math": [
+        {
+          "id": 1,
+          "prompt": "9 + 6",
+          "answer": 15
+        },
+        {
+          "id": 2,
+          "prompt": "25 − 8",
+          "answer": 17
+        },
+        {
+          "id": 3,
+          "prompt": "5 × 3",
+          "answer": 15
+        },
+        {
+          "id": 4,
+          "prompt": "24 ÷ 4",
+          "answer": 6
+        },
+        {
+          "id": 5,
+          "prompt": "14 + 5",
+          "answer": 19
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Internet und Netzwerk",
+      "text": "Ein Netzwerk verbindet Geräte, damit sie Daten austauschen können. WLAN verbindet Geräte drahtlos mit einem lokalen Netzwerk. Ein Netzwerkkabel ermöglicht eine Verbindung über Kabel. Ein Router verbindet Netzwerke und ermöglicht zu Hause meist den Zugang zum Internet. Das Internet ist ein weltweiter Verbund von Netzwerken. Ein Browser ist ein Programm zum Öffnen von Webseiten.\n\nBeispiel\nDein Tablet verbindet sich per WLAN mit dem Router. Über den Internetzugang kannst du eine Webseite im Browser öffnen.",
+      "questions": [
+        {
+          "id": 11,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was verbindet Geräte zum Datenaustausch?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Ein Papierkorb"
+            },
+            {
+              "id": "1",
+              "label": "Ein Texteditor"
+            },
+            {
+              "id": "2",
+              "label": "Ein Netzwerk"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "2"
+          ],
+          "solution": "Ein Netzwerk ermöglicht Datenaustausch zwischen Geräten."
+        },
+        {
+          "id": 12,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was bedeutet WLAN?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Drahtloses lokales Netzwerk"
+            },
+            {
+              "id": "1",
+              "label": "Ein Drucker"
+            },
+            {
+              "id": "2",
+              "label": "Ein USB-Stick"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "0"
+          ],
+          "solution": "WLAN verwendet Funk statt eines Netzwerkkabels."
+        },
+        {
+          "id": 13,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was nutzt du zum Öffnen einer Webseite?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Ein Netzteil"
+            },
+            {
+              "id": "1",
+              "label": "Einen Browser"
+            },
+            {
+              "id": "2",
+              "label": "Einen Papierkorb"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "1"
+          ],
+          "solution": "Ein Browser zeigt Webseiten an."
+        },
+        {
+          "id": 14,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Welches Gerät verbindet zu Hause meist das Heimnetz mit dem Internet?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Tastatur"
+            },
+            {
+              "id": "1",
+              "label": "Bildschirm"
+            },
+            {
+              "id": "2",
+              "label": "Router"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "2"
+          ],
+          "solution": "Der Router verbindet Netzwerke."
+        },
+        {
+          "id": 15,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was ist das Internet?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Ein weltweiter Verbund von Netzwerken"
+            },
+            {
+              "id": "1",
+              "label": "Ein einzelner Ordner"
+            },
+            {
+              "id": "2",
+              "label": "Eine Tastatur"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "0"
+          ],
+          "solution": "Das Internet besteht aus vielen verbundenen Netzwerken."
+        }
+      ],
+      "math": [
+        {
+          "id": 1,
+          "prompt": "8 + 9",
+          "answer": 17
+        },
+        {
+          "id": 2,
+          "prompt": "30 − 12",
+          "answer": 18
+        },
+        {
+          "id": 3,
+          "prompt": "4 × 6",
+          "answer": 24
+        },
+        {
+          "id": 4,
+          "prompt": "20 ÷ 5",
+          "answer": 4
+        },
+        {
+          "id": 5,
+          "prompt": "16 + 7",
+          "answer": 23
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Sicher am Computer",
+      "text": "Verwende lange, unterschiedliche Passwörter für verschiedene Konten. Gib deine Passwörter nicht weiter. Bei der Zwei-Faktor-Anmeldung ist neben dem Passwort ein weiterer Nachweis nötig, etwa eine Bestätigung am Handy. Updates können Sicherheitslücken schließen. Phishing ist der Versuch, dich mit falschen Nachrichten zur Preisgabe von Daten zu verleiten. Backups sind Sicherungskopien wichtiger Daten.\n\nBeispiel\nEine unbekannte E-Mail fordert dein Passwort. Öffne keinen verdächtigen Link und prüfe den Absender über einen bekannten, vertrauenswürdigen Weg.",
+      "questions": [
+        {
+          "id": 16,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Wie sollten Passwörter sein?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Überall gleich"
+            },
+            {
+              "id": "1",
+              "label": "Lang und für jedes Konto unterschiedlich"
+            },
+            {
+              "id": "2",
+              "label": "Öffentlich bekannt"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "1"
+          ],
+          "solution": "Lange, einzigartige Passwörter erhöhen die Sicherheit."
+        },
+        {
+          "id": 17,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was ist Phishing?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Ein Sicherungsordner"
+            },
+            {
+              "id": "1",
+              "label": "Ein normaler Neustart"
+            },
+            {
+              "id": "2",
+              "label": "Ein Täuschungsversuch, um Daten zu bekommen"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "2"
+          ],
+          "solution": "Phishing nutzt täuschende Nachrichten oder Webseiten."
+        },
+        {
+          "id": 18,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Warum sind Updates wichtig?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Sie können Sicherheitslücken schließen"
+            },
+            {
+              "id": "1",
+              "label": "Sie machen Passwörter öffentlich"
+            },
+            {
+              "id": "2",
+              "label": "Sie löschen immer alle Daten"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "0"
+          ],
+          "solution": "Updates können bekannte Sicherheitsprobleme beheben."
+        },
+        {
+          "id": 19,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was ist ein Backup?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Ein Bildschirm"
+            },
+            {
+              "id": "1",
+              "label": "Eine Sicherungskopie"
+            },
+            {
+              "id": "2",
+              "label": "Ein Browser"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "1"
+          ],
+          "solution": "Ein Backup ist eine Sicherungskopie."
+        },
+        {
+          "id": 20,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was ist ein Beispiel für einen zweiten Anmeldenachweis?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Die Farbe des PCs"
+            },
+            {
+              "id": "1",
+              "label": "Der Dateiname"
+            },
+            {
+              "id": "2",
+              "label": "Eine Bestätigung am Handy"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "2"
+          ],
+          "solution": "Ein weiterer Nachweis schützt die Anmeldung zusätzlich."
+        }
+      ],
+      "math": [
+        {
+          "id": 1,
+          "prompt": "12 + 8",
+          "answer": 20
+        },
+        {
+          "id": 2,
+          "prompt": "22 − 7",
+          "answer": 15
+        },
+        {
+          "id": 3,
+          "prompt": "2 × 9",
+          "answer": 18
+        },
+        {
+          "id": 4,
+          "prompt": "36 ÷ 6",
+          "answer": 6
+        },
+        {
+          "id": 5,
+          "prompt": "11 + 13",
+          "answer": 24
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Einfache Fehlersuche",
+      "text": "Wenn etwas nicht funktioniert, prüfe zuerst einfache Ursachen. Ist das Gerät eingeschaltet? Sind die Kabel angeschlossen? Ist die richtige Einstellung gewählt? Prüfe jeweils nur eine Sache und teste danach erneut. Ein Neustart kann manche Probleme beheben; speichere vorher offene Arbeit. Wenn du nicht weiterkommst, beschreibe den Fehler genau und hole Hilfe.\n\nBeispiel\nEin Drucker druckt nicht. Prüfe, ob er eingeschaltet ist und ob Papier vorhanden ist. Teste danach erneut.",
+      "questions": [
+        {
+          "id": 21,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Der Bildschirm bleibt schwarz. Was prüfst du zuerst?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Strom und Anschluss"
+            },
+            {
+              "id": "1",
+              "label": "Alle Dateien löschen"
+            },
+            {
+              "id": "2",
+              "label": "Windows neu installieren"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "0"
+          ],
+          "solution": "Einfache Ursachen wie Strom und Kabel zuerst prüfen."
+        },
+        {
+          "id": 22,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was sollte vor einem Neustart passieren?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Passwort veröffentlichen"
+            },
+            {
+              "id": "1",
+              "label": "Offene Arbeit speichern"
+            },
+            {
+              "id": "2",
+              "label": "Alle Programme löschen"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "1"
+          ],
+          "solution": "Speichern schützt ungesicherte Arbeit."
+        },
+        {
+          "id": 23,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Wie gehst du bei der Fehlersuche vor?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Alles gleichzeitig ändern"
+            },
+            {
+              "id": "1",
+              "label": "Zufällig Einstellungen ändern"
+            },
+            {
+              "id": "2",
+              "label": "Eine Sache prüfen und erneut testen"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "2"
+          ],
+          "solution": "Einzelne Tests helfen, die Ursache zu finden."
+        },
+        {
+          "id": 24,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was prüfst du bei einem Drucker ohne Ausdruck?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Ob Papier vorhanden ist"
+            },
+            {
+              "id": "1",
+              "label": "Ob das Wetter schön ist"
+            },
+            {
+              "id": "2",
+              "label": "Ob die Maus blinkt"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "0"
+          ],
+          "solution": "Fehlendes Papier ist eine mögliche Ursache."
+        },
+        {
+          "id": 25,
+          "points": 4,
+          "kind": "single",
+          "prompt": "Was hilft dem IT-Support?",
+          "options": [
+            {
+              "id": "0",
+              "label": "Nur „geht nicht“ sagen"
+            },
+            {
+              "id": "1",
+              "label": "Den Fehler und bisherige Tests genau beschreiben"
+            },
+            {
+              "id": "2",
+              "label": "Den Fehler verschweigen"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "1"
+          ],
+          "solution": "Eine genaue Beschreibung erleichtert die Fehlersuche."
+        }
+      ],
+      "math": [
+        {
+          "id": 1,
+          "prompt": "15 + 6",
+          "answer": 21
+        },
+        {
+          "id": 2,
+          "prompt": "40 − 15",
+          "answer": 25
+        },
+        {
+          "id": 3,
+          "prompt": "5 × 5",
+          "answer": 25
+        },
+        {
+          "id": 4,
+          "prompt": "28 ÷ 7",
+          "answer": 4
+        },
+        {
+          "id": 5,
+          "prompt": "18 + 4",
+          "answer": 22
+        }
+      ]
+    }
+  ]
+}

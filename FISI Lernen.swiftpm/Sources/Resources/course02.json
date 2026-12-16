@@ -1,0 +1,1006 @@
+{
+  "id": 2,
+  "title": "Computerhardware",
+  "sections": [
+    {
+      "id": 1,
+      "title": "Aufbau und Mainboard",
+      "text": "Lernabschnitt 1: Aufbau und Mainboard\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nIm Inneren eines Computers arbeiten mehrere Bauteile zusammen. Jedes hat eine\nbestimmte Aufgabe. Das Mainboard ist die große Platine, auf der wichtige Teile\nangeschlossen oder eingesetzt werden. Es verbindet die Bauteile miteinander, damit\nsie Daten austauschen können. Beim Betrachten eines Computers hilft es, die\nBauteile nicht nur am Namen, sondern vor allem an ihrer Aufgabe zu erkennen.\n\nGrundbegriffe\nBauteil: ein einzelner Bestandteil des Computers.\n\nGehäuse: die äußere Hülle, in der PC-Teile untergebracht sind.\n\nMainboard: die zentrale Platine, die wichtige Bauteile verbindet.\n\nAnschluss: eine Stelle, an der ein Gerät oder Bauteil verbunden wird.\n\nVerbindung: die Möglichkeit für Bauteile, Daten auszutauschen.\n\nAufbau: die Anordnung und Zusammenarbeit verschiedener Bestandteile.\n\nSo hängen die Begriffe zusammen\nDas Gehäuse bietet Platz für Mainboard und weitere Teile. Auf beziehungsweise an\ndem Mainboard befinden sich passende Verbindungen zu anderen Bauteilen. Wenn du\ndir einen PC wie einen gemeinsamen Arbeitsplatz vorstellst, sind die einzelnen\nBauteile für verschiedene Arbeiten zuständig. Damit die Arbeit funktioniert, müssen\nsie miteinander verbunden sein. Das Mainboard übernimmt dabei die wichtige\nAufgabe einer gemeinsamen Grundlage. Es allein führt nicht alle Arbeiten aus. Du\nsolltest deshalb zwei Fragen getrennt beantworten können: Wo befindet sich das\nBauteil, und wofür wird es gebraucht?\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 1,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „Bauteil“ richtig? Kreuze genau ein\nKästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) die äußere Hülle, in der PC-Teile untergebracht sind"
+            },
+            {
+              "id": "B",
+              "label": "B) ein einzelner Bestandteil des Computers"
+            },
+            {
+              "id": "C",
+              "label": "C) eine Stelle, an der ein Gerät oder Bauteil verbunden wird"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "B"
+          ],
+          "solution": "Richtig: B) ein einzelner Bestandteil des Computers\n\nBegründung: Das ist die im Text erklärte Bedeutung von Bauteil."
+        },
+        {
+          "id": 2,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Das Mainboard ist einfach nur ein anderes Wort für Bildschirm."
+            },
+            {
+              "id": "B",
+              "label": "B) Das Mainboard verbindet wichtige Computerteile."
+            },
+            {
+              "id": "C",
+              "label": "C) Computerbauteile haben grundsätzlich keine unterschiedlichen Aufgaben."
+            },
+            {
+              "id": "D",
+              "label": "D) Im Gehäuse sind Teile eines Computers untergebracht."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "B",
+            "D"
+          ],
+          "solution": "Richtig sind: B) Das Mainboard verbindet wichtige Computerteile. / D) Im Gehäuse sind Teile\neines Computers untergebracht.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 3,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "Bauteil bedeutet: ein einzelner Bestandteil des Computers.",
+            "Gehäuse bedeutet: eine Stelle, an der ein Gerät oder Bauteil verbunden wird.",
+            "Verbindung bedeutet: die Möglichkeit für Bauteile, Daten auszutauschen.",
+            "Anschluss bedeutet: die zentrale Platine, die wichtige Bauteile verbindet."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: Bauteil bedeutet: ein einzelner Bestandteil des Computers.\n\n2. Falsch: Gehäuse bedeutet: eine Stelle, an der ein Gerät oder Bauteil verbunden wird.\n\n3. Richtig: Verbindung bedeutet: die Möglichkeit für Bauteile, Daten auszutauschen.\n\n4. Falsch: Anschluss bedeutet: die zentrale Platine, die wichtige Bauteile verbindet.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 4,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "Bauteil",
+              "label": "Bauteil"
+            },
+            {
+              "id": "Gehäuse",
+              "label": "Gehäuse"
+            },
+            {
+              "id": "Mainboard",
+              "label": "Mainboard"
+            },
+            {
+              "id": "Anschluss",
+              "label": "Anschluss"
+            },
+            {
+              "id": "Verbindung",
+              "label": "Verbindung"
+            },
+            {
+              "id": "Aufbau",
+              "label": "Aufbau"
+            }
+          ],
+          "items": [
+            "… - Begriff für: die zentrale Platine, die wichtige Bauteile verbindet",
+            "… - Begriff für: die Möglichkeit für Bauteile, Daten auszutauschen",
+            "… - Begriff für: die äußere Hülle, in der PC-Teile untergebracht sind",
+            "… - Begriff für: die Anordnung und Zusammenarbeit verschiedener Bestandteile"
+          ],
+          "answers": [
+            "Mainboard",
+            "Verbindung",
+            "Gehäuse",
+            "Aufbau"
+          ],
+          "solution": "Einzutragen sind: 1. Mainboard; 2. Verbindung; 3. Gehäuse; 4. Aufbau.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 5,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) eine Stelle, an der ein Gerät oder Bauteil verbunden wird"
+            },
+            {
+              "id": "B",
+              "label": "B) ein einzelner Bestandteil des Computers"
+            },
+            {
+              "id": "C",
+              "label": "C) die Anordnung und Zusammenarbeit verschiedener Bestandteile"
+            },
+            {
+              "id": "D",
+              "label": "D) die äußere Hülle, in der PC-Teile untergebracht sind"
+            }
+          ],
+          "items": [
+            "Bauteil: …",
+            "Gehäuse: …",
+            "Anschluss: …",
+            "Aufbau: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: Bauteil - ein einzelner Bestandteil des Computers; Gehäuse - die äußere Hülle, in\nder PC-Teile untergebracht sind; Anschluss - eine Stelle, an der ein Gerät oder Bauteil verbunden\nwird; Aufbau - die Anordnung und Zusammenarbeit verschiedener Bestandteile.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 6,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Erkläre die Aufgabe des Mainboards. (3 Punkte)\n\nb) Wozu dient ein Computergehäuse? (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Erkläre die Aufgabe des Mainboards.\n\nMusterantwort: Das Mainboard ist die zentrale Platine und verbindet wichtige\nComputerbauteile.\n\nb) Wozu dient ein Computergehäuse?\n\nMusterantwort: Das Gehäuse nimmt die inneren Computerteile auf.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 7,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: Du öffnest gedanklich ein PC-Gehäuse und möchtest die wichtigsten Teile\neinordnen.\n\na) Was ist das Mainboard in dieser Situation? (4 Punkte)\n\nb) Warum sind Verbindungen zwischen Bauteilen nötig? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: Du öffnest gedanklich ein PC-Gehäuse und möchtest die wichtigsten Teile\neinordnen.\n\na) Was ist das Mainboard in dieser Situation?\n\nMusterantwort: Die zentrale Platine, an der weitere Bauteile angeschlossen\nbeziehungsweise eingesetzt werden.\n\nb) Warum sind Verbindungen zwischen Bauteilen nötig?\n\nMusterantwort: Nur so können die Bauteile zusammenarbeiten und Daten austauschen.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    },
+    {
+      "id": 2,
+      "title": "Prozessor und Arbeitsspeicher",
+      "text": "Lernabschnitt 2: Prozessor und Arbeitsspeicher\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nDer Prozessor, häufig CPU genannt, führt Rechen- und Verarbeitungsschritte aus. Der\nArbeitsspeicher, kurz RAM, hält Daten bereit, die bei laufenden Arbeiten gerade\ngebraucht werden. Beide Bauteile erfüllen unterschiedliche Aufgaben. Bei der\nNutzung eines Programms arbeitet die CPU mit Daten, während der RAM kurzfristig\nPlatz für benötigte Daten bietet.\n\nGrundbegriffe\nCPU: der Prozessor, der Rechen- und Verarbeitungsschritte ausführt.\n\nRAM: der Arbeitsspeicher für aktuell benötigte Daten.\n\nRechenschritt: eine einzelne Verarbeitung von Daten.\n\nkurzfristig: nur für die aktuelle Nutzung gedacht.\n\nlaufendes Programm: eine Anwendung, die gerade verwendet wird.\n\nVerarbeitung: das Bearbeiten von Daten nach Anweisungen.\n\nSo hängen die Begriffe zusammen\nStell dir vor, du bearbeitest einen Text. Der Computer benötigt währenddessen Daten\ndes geöffneten Programms und deiner Arbeit. Dafür ist der RAM wichtig. Die CPU führt\ndie Rechen- und Verarbeitungsschritte aus, die für die Bedienung nötig sind. Wenn du\ndie Aufgabe von CPU und RAM vergleichst, denke an zwei verschiedene Tätigkeiten:\nrechnen und bearbeiten auf der einen, momentan benötigte Daten bereithalten auf\nder anderen Seite. RAM ist nicht dasselbe wie der langfristige Speicher für abgelegte\nDateien. Diese Unterscheidung ist besonders wichtig, weil beide im Alltag oft nur\nSpeicher genannt werden.\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 8,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „RAM“ richtig? Kreuze genau ein\nKästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) eine Anwendung, die gerade verwendet wird"
+            },
+            {
+              "id": "B",
+              "label": "B) eine einzelne Verarbeitung von Daten"
+            },
+            {
+              "id": "C",
+              "label": "C) der Arbeitsspeicher für aktuell benötigte Daten"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "C"
+          ],
+          "solution": "Richtig: C) der Arbeitsspeicher für aktuell benötigte Daten\n\nBegründung: Das ist die im Text erklärte Bedeutung von RAM."
+        },
+        {
+          "id": 9,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Die CPU übernimmt Verarbeitungsschritte."
+            },
+            {
+              "id": "B",
+              "label": "B) RAM hält gerade benötigte Daten bereit."
+            },
+            {
+              "id": "C",
+              "label": "C) RAM ist der Name für den Bildschirm."
+            },
+            {
+              "id": "D",
+              "label": "D) CPU und RAM sind exakt dasselbe Bauteil."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "A",
+            "B"
+          ],
+          "solution": "Richtig sind: A) Die CPU übernimmt Verarbeitungsschritte. / B) RAM hält gerade benötigte\nDaten bereit.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 10,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "CPU bedeutet: der Prozessor, der Rechen- und Verarbeitungsschritte ausführt.",
+            "RAM bedeutet: nur für die aktuelle Nutzung gedacht.",
+            "laufendes Programm bedeutet: eine Anwendung, die gerade verwendet wird.",
+            "kurzfristig bedeutet: eine einzelne Verarbeitung von Daten."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: CPU bedeutet: der Prozessor, der Rechen- und Verarbeitungsschritte ausführt.\n\n2. Falsch: RAM bedeutet: nur für die aktuelle Nutzung gedacht.\n\n3. Richtig: laufendes Programm bedeutet: eine Anwendung, die gerade verwendet wird.\n\n4. Falsch: kurzfristig bedeutet: eine einzelne Verarbeitung von Daten.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 11,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "CPU",
+              "label": "CPU"
+            },
+            {
+              "id": "RAM",
+              "label": "RAM"
+            },
+            {
+              "id": "Rechenschritt",
+              "label": "Rechenschritt"
+            },
+            {
+              "id": "kurzfristig",
+              "label": "kurzfristig"
+            },
+            {
+              "id": "laufendes Programm",
+              "label": "laufendes Programm"
+            },
+            {
+              "id": "Verarbeitung",
+              "label": "Verarbeitung"
+            }
+          ],
+          "items": [
+            "… - Begriff für: eine einzelne Verarbeitung von Daten",
+            "… - Begriff für: eine Anwendung, die gerade verwendet wird",
+            "… - Begriff für: der Arbeitsspeicher für aktuell benötigte Daten",
+            "… - Begriff für: das Bearbeiten von Daten nach Anweisungen"
+          ],
+          "answers": [
+            "Rechenschritt",
+            "laufendes Programm",
+            "RAM",
+            "Verarbeitung"
+          ],
+          "solution": "Einzutragen sind: 1. Rechenschritt; 2. laufendes Programm; 3. RAM; 4. Verarbeitung.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 12,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) nur für die aktuelle Nutzung gedacht"
+            },
+            {
+              "id": "B",
+              "label": "B) der Prozessor, der Rechen- und Verarbeitungsschritte ausführt"
+            },
+            {
+              "id": "C",
+              "label": "C) das Bearbeiten von Daten nach Anweisungen"
+            },
+            {
+              "id": "D",
+              "label": "D) der Arbeitsspeicher für aktuell benötigte Daten"
+            }
+          ],
+          "items": [
+            "CPU: …",
+            "RAM: …",
+            "kurzfristig: …",
+            "Verarbeitung: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: CPU - der Prozessor, der Rechen- und Verarbeitungsschritte ausführt; RAM - der\nArbeitsspeicher für aktuell benötigte Daten; kurzfristig - nur für die aktuelle Nutzung gedacht;\nVerarbeitung - das Bearbeiten von Daten nach Anweisungen.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 13,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Worin unterscheiden sich CPU und RAM? (3 Punkte)\n\nb) Warum ist RAM bei einem geöffneten Programm nützlich? (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Worin unterscheiden sich CPU und RAM?\n\nMusterantwort: Die CPU verarbeitet Daten; RAM hält Daten bereit, die gerade benötigt\nwerden.\n\nb) Warum ist RAM bei einem geöffneten Programm nützlich?\n\nMusterantwort: Der Arbeitsspeicher hält Daten bereit, mit denen das laufende Programm\narbeitet.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 14,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: Ein Schreibprogramm ist geöffnet und du bearbeitest einen Text.\n\na) Welches Bauteil führt Verarbeitungsschritte aus? (4 Punkte)\n\nb) Welches Bauteil hält momentan benötigte Daten bereit? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: Ein Schreibprogramm ist geöffnet und du bearbeitest einen Text.\n\na) Welches Bauteil führt Verarbeitungsschritte aus?\n\nMusterantwort: Die CPU übernimmt die Verarbeitung.\n\nb) Welches Bauteil hält momentan benötigte Daten bereit?\n\nMusterantwort: Der RAM hält die gerade benötigten Daten bereit.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    },
+    {
+      "id": 3,
+      "title": "SSD und HDD: Daten aufbewahren",
+      "text": "Lernabschnitt 3: SSD und HDD: Daten aufbewahren\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nFür Dateien, die du später wieder öffnen möchtest, braucht ein Computer dauerhaften\nSpeicher. Zwei wichtige Arten sind SSD und HDD. Beide dienen dazu, Daten auch\nnach dem Ausschalten aufzubewahren. Eine SSD speichert Daten ohne bewegliche\nMagnetscheiben. Eine HDD nutzt sich drehende magnetische Scheiben. Deshalb\nunterscheiden sich die Techniken, obwohl sie denselben Grundzweck haben.\n\nGrundbegriffe\nSSD: ein dauerhaftes Speicherlaufwerk ohne drehende Magnetscheiben.\n\nHDD: ein dauerhaftes Speicherlaufwerk mit drehenden Magnetscheiben.\n\ndauerhaft: Daten bleiben nach dem Ausschalten gespeichert.\n\nDatei: eine gespeicherte Einheit mit Informationen.\n\nSpeicherlaufwerk: ein Bauteil zum Aufbewahren von Dateien.\n\nUnterschied: SSD und HDD verwenden verschiedene Speichertechniken.\n\nSo hängen die Begriffe zusammen\nWenn du einen Text speicherst, soll er nach dem nächsten Start noch vorhanden sein.\nDafür reicht der Arbeitsspeicher nicht aus: Er ist für aktuell benötigte Daten zuständig.\nEin Speicherlaufwerk wie SSD oder HDD bewahrt gespeicherte Dateien langfristig auf.\nSSDs sind im Alltag häufig schneller als HDDs, HDDs können für das Aufbewahren\ngroßer Datenmengen verwendet werden. Für die Grundkenntnisse ist entscheidend,\ndass beide Laufwerke dauerhaften Speicher anbieten, während RAM etwas anderes\nist. Beschreibe außerdem die beiden Bauarten, statt nur die Abkürzungen auswendig\nzu lernen.\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 15,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „dauerhaft“ richtig? Kreuze genau ein\nKästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Daten bleiben nach dem Ausschalten gespeichert"
+            },
+            {
+              "id": "B",
+              "label": "B) SSD und HDD verwenden verschiedene Speichertechniken"
+            },
+            {
+              "id": "C",
+              "label": "C) eine gespeicherte Einheit mit Informationen"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "A"
+          ],
+          "solution": "Richtig: A) Daten bleiben nach dem Ausschalten gespeichert\n\nBegründung: Das ist die im Text erklärte Bedeutung von dauerhaft."
+        },
+        {
+          "id": 16,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Eine SSD speichert Daten nur, solange der Computer eingeschaltet ist."
+            },
+            {
+              "id": "B",
+              "label": "B) RAM und HDD haben genau dieselbe Aufgabe."
+            },
+            {
+              "id": "C",
+              "label": "C) Eine HDD verwendet sich drehende magnetische Scheiben."
+            },
+            {
+              "id": "D",
+              "label": "D) Sowohl SSD als auch HDD können Dateien dauerhaft speichern."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "C",
+            "D"
+          ],
+          "solution": "Richtig sind: C) Eine HDD verwendet sich drehende magnetische Scheiben. / D) Sowohl SSD\nals auch HDD können Dateien dauerhaft speichern.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 17,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "SSD bedeutet: ein dauerhaftes Speicherlaufwerk ohne drehende Magnetscheiben.",
+            "HDD bedeutet: eine gespeicherte Einheit mit Informationen.",
+            "Speicherlaufwerk bedeutet: ein Bauteil zum Aufbewahren von Dateien.",
+            "Datei bedeutet: Daten bleiben nach dem Ausschalten gespeichert."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: SSD bedeutet: ein dauerhaftes Speicherlaufwerk ohne drehende\nMagnetscheiben.\n\n2. Falsch: HDD bedeutet: eine gespeicherte Einheit mit Informationen.\n\n3. Richtig: Speicherlaufwerk bedeutet: ein Bauteil zum Aufbewahren von Dateien.\n\n4. Falsch: Datei bedeutet: Daten bleiben nach dem Ausschalten gespeichert.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 18,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "SSD",
+              "label": "SSD"
+            },
+            {
+              "id": "HDD",
+              "label": "HDD"
+            },
+            {
+              "id": "dauerhaft",
+              "label": "dauerhaft"
+            },
+            {
+              "id": "Datei",
+              "label": "Datei"
+            },
+            {
+              "id": "Speicherlaufwerk",
+              "label": "Speicherlaufwerk"
+            },
+            {
+              "id": "Unterschied",
+              "label": "Unterschied"
+            }
+          ],
+          "items": [
+            "… - Begriff für: Daten bleiben nach dem Ausschalten gespeichert",
+            "… - Begriff für: ein Bauteil zum Aufbewahren von Dateien",
+            "… - Begriff für: ein dauerhaftes Speicherlaufwerk mit drehenden Magnetscheiben",
+            "… - Begriff für: SSD und HDD verwenden verschiedene Speichertechniken"
+          ],
+          "answers": [
+            "dauerhaft",
+            "Speicherlaufwerk",
+            "HDD",
+            "Unterschied"
+          ],
+          "solution": "Einzutragen sind: 1. dauerhaft; 2. Speicherlaufwerk; 3. HDD; 4. Unterschied.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 19,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) eine gespeicherte Einheit mit Informationen"
+            },
+            {
+              "id": "B",
+              "label": "B) ein dauerhaftes Speicherlaufwerk ohne drehende Magnetscheiben"
+            },
+            {
+              "id": "C",
+              "label": "C) SSD und HDD verwenden verschiedene Speichertechniken"
+            },
+            {
+              "id": "D",
+              "label": "D) ein dauerhaftes Speicherlaufwerk mit drehenden Magnetscheiben"
+            }
+          ],
+          "items": [
+            "SSD: …",
+            "HDD: …",
+            "Datei: …",
+            "Unterschied: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: SSD - ein dauerhaftes Speicherlaufwerk ohne drehende Magnetscheiben; HDD - ein\ndauerhaftes Speicherlaufwerk mit drehenden Magnetscheiben; Datei - eine gespeicherte Einheit mit\nInformationen; Unterschied - SSD und HDD verwenden verschiedene Speichertechniken.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 20,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Welchen gemeinsamen Zweck haben SSD und HDD? (3 Punkte)\n\nb) Erkläre den technischen Grundunterschied zwischen SSD und HDD. (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Welchen gemeinsamen Zweck haben SSD und HDD?\n\nMusterantwort: Beide bewahren Dateien auch nach dem Ausschalten des Computers auf.\n\nb) Erkläre den technischen Grundunterschied zwischen SSD und HDD.\n\nMusterantwort: Die SSD hat keine drehenden Magnetscheiben, die HDD arbeitet mit\ndrehenden magnetischen Scheiben.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 21,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: Du speicherst dein fertiges Arbeitsblatt und schaltest den PC aus.\n\na) Auf welchem Bauteiltyp soll das Arbeitsblatt liegen? (4 Punkte)\n\nb) Warum ist RAM für die dauerhafte Ablage nicht passend? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: Du speicherst dein fertiges Arbeitsblatt und schaltest den PC aus.\n\na) Auf welchem Bauteiltyp soll das Arbeitsblatt liegen?\n\nMusterantwort: Auf einem dauerhaften Speicherlaufwerk, zum Beispiel SSD oder HDD.\n\nb) Warum ist RAM für die dauerhafte Ablage nicht passend?\n\nMusterantwort: RAM dient dazu, Daten während der laufenden Nutzung bereitzuhalten,\nnicht der dauerhaften Ablage.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    },
+    {
+      "id": 4,
+      "title": "Grafikkarte und Netzteil",
+      "text": "Lernabschnitt 4: Grafikkarte und Netzteil\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nDie Grafikkarte übernimmt Aufgaben rund um die Darstellung von Bildern. Häufig wird\nder dazugehörige Grafikprozessor GPU genannt. Das Netzteil ist für die\nStromversorgung der Computerbauteile zuständig. Beide Teile sind wichtig, haben\naber ganz verschiedene Aufgaben. Die Grafikkarte hilft bei der Bilddarstellung, das\nNetzteil versorgt die Computerteile mit elektrischer Energie.\n\nGrundbegriffe\nGrafikkarte: ein Bauteil für die Verarbeitung und Ausgabe von Bilddaten.\n\nGPU: der Grafikprozessor für Berechnungen rund um Bilder.\n\nNetzteil: das Bauteil, das die PC-Komponenten mit Strom versorgt.\n\nStromversorgung: die Bereitstellung elektrischer Energie.\n\nBilddarstellung: das Sichtbarmachen von Bildern und grafischen Inhalten.\n\nAufgabentrennung: verschiedene Bauteile übernehmen unterschiedliche Aufgaben.\n\nSo hängen die Begriffe zusammen\nWenn du einen Inhalt auf dem Bildschirm ansiehst, werden dazu Bilddaten\nverarbeitet. Die Grafikkarte beziehungsweise die GPU übernimmt dafür Aufgaben.\nDamit ein Computer überhaupt arbeiten kann, müssen seine Teile versorgt werden.\nDas erledigt das Netzteil. Eine gute Merkhilfe ist die Frage: Geht es um Bilder oder um\nStrom? Bilder weisen auf Grafikkarte und GPU hin, Strom auf das Netzteil. Das Netzteil\nerstellt keine Texte und die GPU ersetzt nicht die Stromversorgung. Auch hier gilt,\ndass mehrere spezialisierte Teile zusammen den gesamten Computer bilden.\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 22,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „Stromversorgung“ richtig? Kreuze\ngenau ein Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) das Sichtbarmachen von Bildern und grafischen Inhalten"
+            },
+            {
+              "id": "B",
+              "label": "B) ein Bauteil für die Verarbeitung und Ausgabe von Bilddaten"
+            },
+            {
+              "id": "C",
+              "label": "C) die Bereitstellung elektrischer Energie"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "C"
+          ],
+          "solution": "Richtig: C) die Bereitstellung elektrischer Energie\n\nBegründung: Das ist die im Text erklärte Bedeutung von Stromversorgung."
+        },
+        {
+          "id": 23,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Die GPU verarbeitet Aufgaben rund um Bilder."
+            },
+            {
+              "id": "B",
+              "label": "B) Eine Grafikkarte ersetzt die Stromversorgung des Computers."
+            },
+            {
+              "id": "C",
+              "label": "C) Das Netzteil versorgt die PC-Teile mit Strom."
+            },
+            {
+              "id": "D",
+              "label": "D) Das Netzteil ist das gleiche Bauteil wie die Maus."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "solution": "Richtig sind: A) Die GPU verarbeitet Aufgaben rund um Bilder. / C) Das Netzteil versorgt die\nPC-Teile mit Strom.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 24,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "Grafikkarte bedeutet: ein Bauteil für die Verarbeitung und Ausgabe von Bilddaten.",
+            "GPU bedeutet: die Bereitstellung elektrischer Energie.",
+            "Bilddarstellung bedeutet: das Sichtbarmachen von Bildern und grafischen Inhalten.",
+            "Stromversorgung bedeutet: das Bauteil, das die PC-Komponenten mit Strom versorgt."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: Grafikkarte bedeutet: ein Bauteil für die Verarbeitung und Ausgabe von\nBilddaten.\n\n2. Falsch: GPU bedeutet: die Bereitstellung elektrischer Energie.\n\n3. Richtig: Bilddarstellung bedeutet: das Sichtbarmachen von Bildern und grafischen\nInhalten.\n\n4. Falsch: Stromversorgung bedeutet: das Bauteil, das die PC-Komponenten mit Strom\nversorgt.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 25,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "Grafikkarte",
+              "label": "Grafikkarte"
+            },
+            {
+              "id": "GPU",
+              "label": "GPU"
+            },
+            {
+              "id": "Netzteil",
+              "label": "Netzteil"
+            },
+            {
+              "id": "Stromversorgung",
+              "label": "Stromversorgung"
+            },
+            {
+              "id": "Bilddarstellung",
+              "label": "Bilddarstellung"
+            },
+            {
+              "id": "Aufgabentrennung",
+              "label": "Aufgabentrennung"
+            }
+          ],
+          "items": [
+            "… - Begriff für: das Bauteil, das die PC-Komponenten mit Strom versorgt",
+            "… - Begriff für: das Sichtbarmachen von Bildern und grafischen Inhalten",
+            "… - Begriff für: der Grafikprozessor für Berechnungen rund um Bilder",
+            "… - Begriff für: verschiedene Bauteile übernehmen unterschiedliche Aufgaben"
+          ],
+          "answers": [
+            "Netzteil",
+            "Bilddarstellung",
+            "GPU",
+            "Aufgabentrennung"
+          ],
+          "solution": "Einzutragen sind: 1. Netzteil; 2. Bilddarstellung; 3. GPU; 4. Aufgabentrennung.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 26,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) die Bereitstellung elektrischer Energie"
+            },
+            {
+              "id": "B",
+              "label": "B) ein Bauteil für die Verarbeitung und Ausgabe von Bilddaten"
+            },
+            {
+              "id": "C",
+              "label": "C) verschiedene Bauteile übernehmen unterschiedliche Aufgaben"
+            },
+            {
+              "id": "D",
+              "label": "D) der Grafikprozessor für Berechnungen rund um Bilder"
+            }
+          ],
+          "items": [
+            "Grafikkarte: …",
+            "GPU: …",
+            "Stromversorgung: …",
+            "Aufgabentrennung: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: Grafikkarte - ein Bauteil für die Verarbeitung und Ausgabe von Bilddaten; GPU - der\nGrafikprozessor für Berechnungen rund um Bilder; Stromversorgung - die Bereitstellung elektrischer\nEnergie; Aufgabentrennung - verschiedene Bauteile übernehmen unterschiedliche Aufgaben.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 27,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Welche Aufgaben haben Grafikkarte beziehungsweise GPU? (3 Punkte)\n\nb) Warum benötigt ein PC ein Netzteil? (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Welche Aufgaben haben Grafikkarte beziehungsweise GPU?\n\nMusterantwort: Sie unterstützen die Verarbeitung und Darstellung von Bilddaten.\n\nb) Warum benötigt ein PC ein Netzteil?\n\nMusterantwort: Das Netzteil stellt die elektrische Energie für die PC-Bauteile bereit.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 28,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: Ein Computer soll Bilder auf dem Monitor darstellen und alle inneren\nBauteile betreiben.\n\na) Welcher Bereich ist für die Bildverarbeitung zuständig? (4 Punkte)\n\nb) Welches Bauteil stellt die nötige Energie bereit? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: Ein Computer soll Bilder auf dem Monitor darstellen und alle inneren Bauteile\nbetreiben.\n\na) Welcher Bereich ist für die Bildverarbeitung zuständig?\n\nMusterantwort: Die Grafikkarte beziehungsweise die GPU.\n\nb) Welches Bauteil stellt die nötige Energie bereit?\n\nMusterantwort: Das Netzteil versorgt die Teile mit Strom.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    },
+    {
+      "id": 5,
+      "title": "Kühlung, Anschlüsse und Zusammenspiel",
+      "text": "Lernabschnitt 5: Kühlung, Anschlüsse und\nZusammenspiel\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nComputerbauteile können während des Betriebs warm werden. Eine Kühlung hilft,\nWärme abzuführen. Anschlüsse ermöglichen die Verbindung zu anderen Geräten, zum\nBeispiel zu Tastatur oder Bildschirm. Damit aus einzelnen Teilen ein nutzbarer\nComputer wird, müssen sie zusammenarbeiten: Strom, Verarbeitung, momentan\nbenötigte Daten, dauerhafter Speicher und Ausgabe erfüllen unterschiedliche Rollen.\n\nGrundbegriffe\nKühlung: das Abführen von Wärme von Computerbauteilen.\n\nLüfter: ein Bauteil, das Luft zur Kühlung bewegt.\n\nAnschluss: eine Verbindungsmöglichkeit für ein Gerät.\n\nZusammenspiel: mehrere PC-Teile erfüllen gemeinsam eine Aufgabe.\n\nSpeicherung: das Aufbewahren von Dateien auf SSD oder HDD.\n\nAusgabe: das Bereitstellen eines Ergebnisses für den Menschen.\n\nSo hängen die Begriffe zusammen\nEin einfaches Beispiel ist das Öffnen eines gespeicherten Textes. Die Datei liegt auf\neinem Speicherlaufwerk. Während sie verwendet wird, werden passende Daten im\nRAM bereitgehalten. Die CPU übernimmt Verarbeitungsschritte und der Bildschirm\nzeigt ein Ergebnis an. Das Netzteil liefert die Energie; eine Kühlung hilft bei der\nWärmeabfuhr. Geräte können über passende Anschlüsse verbunden sein. Keine dieser\nKomponenten übernimmt alle Aufgaben allein. Wer Hardware versteht, sollte deshalb\nnicht nur Bauteile nennen, sondern erklären können, welche Teilaufgabe jedes Bauteil\nbei einer normalen Tätigkeit übernimmt.\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 29,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „Speicherung“ richtig? Kreuze genau\nein Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) ein Bauteil, das Luft zur Kühlung bewegt"
+            },
+            {
+              "id": "B",
+              "label": "B) das Aufbewahren von Dateien auf SSD oder HDD"
+            },
+            {
+              "id": "C",
+              "label": "C) das Bereitstellen eines Ergebnisses für den Menschen"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "B"
+          ],
+          "solution": "Richtig: B) das Aufbewahren von Dateien auf SSD oder HDD\n\nBegründung: Das ist die im Text erklärte Bedeutung von Speicherung."
+        },
+        {
+          "id": 30,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Kühlung führt Wärme von Bauteilen ab."
+            },
+            {
+              "id": "B",
+              "label": "B) Ein Anschluss kann niemals zwei Geräte verbinden."
+            },
+            {
+              "id": "C",
+              "label": "C) Mehrere Computerkomponenten arbeiten bei einer Aufgabe zusammen."
+            },
+            {
+              "id": "D",
+              "label": "D) Ein Lüfter speichert alle Dateien dauerhaft."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "solution": "Richtig sind: A) Kühlung führt Wärme von Bauteilen ab. / C) Mehrere Computerkomponenten\narbeiten bei einer Aufgabe zusammen.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 31,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "Kühlung bedeutet: das Abführen von Wärme von Computerbauteilen.",
+            "Lüfter bedeutet: mehrere PC-Teile erfüllen gemeinsam eine Aufgabe.",
+            "Speicherung bedeutet: das Aufbewahren von Dateien auf SSD oder HDD.",
+            "Zusammenspiel bedeutet: eine Verbindungsmöglichkeit für ein Gerät."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: Kühlung bedeutet: das Abführen von Wärme von Computerbauteilen.\n\n2. Falsch: Lüfter bedeutet: mehrere PC-Teile erfüllen gemeinsam eine Aufgabe.\n\n3. Richtig: Speicherung bedeutet: das Aufbewahren von Dateien auf SSD oder HDD.\n\n4. Falsch: Zusammenspiel bedeutet: eine Verbindungsmöglichkeit für ein Gerät.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 32,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "Kühlung",
+              "label": "Kühlung"
+            },
+            {
+              "id": "Lüfter",
+              "label": "Lüfter"
+            },
+            {
+              "id": "Anschluss",
+              "label": "Anschluss"
+            },
+            {
+              "id": "Zusammenspiel",
+              "label": "Zusammenspiel"
+            },
+            {
+              "id": "Speicherung",
+              "label": "Speicherung"
+            },
+            {
+              "id": "Ausgabe",
+              "label": "Ausgabe"
+            }
+          ],
+          "items": [
+            "… - Begriff für: eine Verbindungsmöglichkeit für ein Gerät",
+            "… - Begriff für: das Aufbewahren von Dateien auf SSD oder HDD",
+            "… - Begriff für: ein Bauteil, das Luft zur Kühlung bewegt",
+            "… - Begriff für: das Bereitstellen eines Ergebnisses für den Menschen"
+          ],
+          "answers": [
+            "Anschluss",
+            "Speicherung",
+            "Lüfter",
+            "Ausgabe"
+          ],
+          "solution": "Einzutragen sind: 1. Anschluss; 2. Speicherung; 3. Lüfter; 4. Ausgabe.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 33,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) mehrere PC-Teile erfüllen gemeinsam eine Aufgabe"
+            },
+            {
+              "id": "B",
+              "label": "B) das Abführen von Wärme von Computerbauteilen"
+            },
+            {
+              "id": "C",
+              "label": "C) das Bereitstellen eines Ergebnisses für den Menschen"
+            },
+            {
+              "id": "D",
+              "label": "D) ein Bauteil, das Luft zur Kühlung bewegt"
+            }
+          ],
+          "items": [
+            "Kühlung: …",
+            "Lüfter: …",
+            "Zusammenspiel: …",
+            "Ausgabe: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: Kühlung - das Abführen von Wärme von Computerbauteilen; Lüfter - ein Bauteil,\ndas Luft zur Kühlung bewegt; Zusammenspiel - mehrere PC-Teile erfüllen gemeinsam eine Aufgabe;\nAusgabe - das Bereitstellen eines Ergebnisses für den Menschen.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 34,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Warum ist Kühlung für Computer sinnvoll? (3 Punkte)\n\nb) Nenne drei unterschiedliche Aufgaben von Computerkomponenten. (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Warum ist Kühlung für Computer sinnvoll?\n\nMusterantwort: Sie hilft, entstehende Wärme von Bauteilen abzuführen.\n\nb) Nenne drei unterschiedliche Aufgaben von Computerkomponenten.\n\nMusterantwort: Zum Beispiel Stromversorgung durch das Netzteil, Verarbeitung durch CPU\nund dauerhafte Ablage durch SSD oder HDD.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 35,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: Du öffnest einen gespeicherten Text, bearbeitest ihn und liest ihn auf dem\nBildschirm.\n\na) Welche Rollen spielen Speicherlaufwerk, RAM und CPU? (4 Punkte)\n\nb) Welche Rollen haben Bildschirm, Netzteil und Kühlung? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: Du öffnest einen gespeicherten Text, bearbeitest ihn und liest ihn auf dem\nBildschirm.\n\na) Welche Rollen spielen Speicherlaufwerk, RAM und CPU?\n\nMusterantwort: Das Laufwerk bewahrt die Datei auf; RAM hält aktuelle Daten bereit; CPU\nverarbeitet Daten.\n\nb) Welche Rollen haben Bildschirm, Netzteil und Kühlung?\n\nMusterantwort: Der Bildschirm zeigt das Ergebnis, das Netzteil liefert Strom und die Kühlung\nführt Wärme ab.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    }
+  ]
+}

@@ -1,0 +1,1006 @@
+{
+  "id": 4,
+  "title": "Netzwerke und Internet",
+  "sections": [
+    {
+      "id": 1,
+      "title": "Netzwerke und Internet unterscheiden",
+      "text": "Lernabschnitt 1: Netzwerke und Internet\nunterscheiden\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nEin Computernetzwerk entsteht, wenn mehrere Geräte so verbunden sind, dass sie\nInformationen austauschen können. Ein lokales Netzwerk verbindet Geräte in einem\nbegrenzten Bereich, etwa innerhalb einer Wohnung. Das Internet verbindet viele\nNetzwerke weltweit. Die Begriffe Netzwerk und Internet sind deshalb nicht\ngleichbedeutend. Ein lokales Netzwerk kann grundsätzlich auch ohne Verbindung zum\nInternet bestehen.\n\nGrundbegriffe\nNetzwerk: eine Verbindung von Geräten zum Austausch von Daten.\n\nlokales Netzwerk: ein Netzwerk in einem begrenzten Bereich.\n\nInternet: ein weltweiter Verbund vieler Netzwerke.\n\nGerät: zum Beispiel ein Computer oder Drucker im Netzwerk.\n\nDatenaustausch: das Übertragen von Informationen zwischen Geräten.\n\nVerbindung: eine Möglichkeit, Informationen zwischen Geräten zu senden.\n\nSo hängen die Begriffe zusammen\nStell dir einen Computer und einen Drucker in derselben Wohnung vor. Sind beide\nüber das Heimnetzwerk verbunden, können sie Daten miteinander austauschen.\nDafür muss nicht jede einzelne Kommunikation über das Internet laufen. Wenn du\ndagegen Informationen aus einem Angebot außerhalb des eigenen Netzes abrufst,\nwird eine Verbindung ins Internet benötigt. Achte bei Beispielen darauf, welches Ziel\nerreicht werden soll: Geht es um Geräte in deiner Wohnung oder um ein entferntes\nAngebot? Diese Frage hilft, lokales Netzwerk und Internet voneinander abzugrenzen.\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 1,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „Netzwerk“ richtig? Kreuze genau ein\nKästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) ein Netzwerk in einem begrenzten Bereich"
+            },
+            {
+              "id": "B",
+              "label": "B) eine Verbindung von Geräten zum Austausch von Daten"
+            },
+            {
+              "id": "C",
+              "label": "C) zum Beispiel ein Computer oder Drucker im Netzwerk"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "B"
+          ],
+          "solution": "Richtig: B) eine Verbindung von Geräten zum Austausch von Daten\n\nBegründung: Das ist die im Text erklärte Bedeutung von Netzwerk."
+        },
+        {
+          "id": 2,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Jedes Netzwerk ist automatisch das gesamte Internet."
+            },
+            {
+              "id": "B",
+              "label": "B) Ein lokales Netzwerk verbindet Geräte in einem begrenzten Bereich."
+            },
+            {
+              "id": "C",
+              "label": "C) In einem lokalen Netzwerk können grundsätzlich keine Daten ausgetauscht werden."
+            },
+            {
+              "id": "D",
+              "label": "D) Das Internet verbindet viele Netzwerke weltweit."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "B",
+            "D"
+          ],
+          "solution": "Richtig sind: B) Ein lokales Netzwerk verbindet Geräte in einem begrenzten Bereich. / D) Das\nInternet verbindet viele Netzwerke weltweit.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 3,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "Netzwerk bedeutet: eine Verbindung von Geräten zum Austausch von Daten.",
+            "lokales Netzwerk bedeutet: zum Beispiel ein Computer oder Drucker im Netzwerk.",
+            "Datenaustausch bedeutet: das Übertragen von Informationen zwischen Geräten.",
+            "Gerät bedeutet: ein weltweiter Verbund vieler Netzwerke."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: Netzwerk bedeutet: eine Verbindung von Geräten zum Austausch von Daten.\n\n2. Falsch: lokales Netzwerk bedeutet: zum Beispiel ein Computer oder Drucker im Netzwerk.\n\n3. Richtig: Datenaustausch bedeutet: das Übertragen von Informationen zwischen Geräten.\n\n4. Falsch: Gerät bedeutet: ein weltweiter Verbund vieler Netzwerke.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 4,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "Netzwerk",
+              "label": "Netzwerk"
+            },
+            {
+              "id": "lokales Netzwerk",
+              "label": "lokales Netzwerk"
+            },
+            {
+              "id": "Internet",
+              "label": "Internet"
+            },
+            {
+              "id": "Gerät",
+              "label": "Gerät"
+            },
+            {
+              "id": "Datenaustausch",
+              "label": "Datenaustausch"
+            },
+            {
+              "id": "Verbindung",
+              "label": "Verbindung"
+            }
+          ],
+          "items": [
+            "… - Begriff für: ein weltweiter Verbund vieler Netzwerke",
+            "… - Begriff für: das Übertragen von Informationen zwischen Geräten",
+            "… - Begriff für: ein Netzwerk in einem begrenzten Bereich",
+            "… - Begriff für: eine Möglichkeit, Informationen zwischen Geräten zu senden"
+          ],
+          "answers": [
+            "Internet",
+            "Datenaustausch",
+            "lokales Netzwerk",
+            "Verbindung"
+          ],
+          "solution": "Einzutragen sind: 1. Internet; 2. Datenaustausch; 3. lokales Netzwerk; 4. Verbindung.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 5,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) zum Beispiel ein Computer oder Drucker im Netzwerk"
+            },
+            {
+              "id": "B",
+              "label": "B) eine Verbindung von Geräten zum Austausch von Daten"
+            },
+            {
+              "id": "C",
+              "label": "C) eine Möglichkeit, Informationen zwischen Geräten zu senden"
+            },
+            {
+              "id": "D",
+              "label": "D) ein Netzwerk in einem begrenzten Bereich"
+            }
+          ],
+          "items": [
+            "Netzwerk: …",
+            "lokales Netzwerk: …",
+            "Gerät: …",
+            "Verbindung: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: Netzwerk - eine Verbindung von Geräten zum Austausch von Daten; lokales\nNetzwerk - ein Netzwerk in einem begrenzten Bereich; Gerät - zum Beispiel ein Computer oder\nDrucker im Netzwerk; Verbindung - eine Möglichkeit, Informationen zwischen Geräten zu senden.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 6,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Was ist ein Computernetzwerk? (3 Punkte)\n\nb) Was unterscheidet ein lokales Netzwerk vom Internet? (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Was ist ein Computernetzwerk?\n\nMusterantwort: Eine Verbindung mehrerer Geräte, damit Informationen ausgetauscht\nwerden können.\n\nb) Was unterscheidet ein lokales Netzwerk vom Internet?\n\nMusterantwort: Ein lokales Netzwerk umfasst einen begrenzten Bereich; das Internet\nverbindet weltweit viele Netzwerke.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 7,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: Ein PC und ein Drucker stehen in derselben Wohnung und sind\nmiteinander verbunden.\n\na) Ist das ein Beispiel für ein lokales Netzwerk? Begründe. (4 Punkte)\n\nb) Wann wäre zusätzlich eine Internetverbindung nötig? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: Ein PC und ein Drucker stehen in derselben Wohnung und sind miteinander\nverbunden.\n\na) Ist das ein Beispiel für ein lokales Netzwerk? Begründe.\n\nMusterantwort: Ja. Die Geräte sind in einem begrenzten Bereich miteinander verbunden.\n\nb) Wann wäre zusätzlich eine Internetverbindung nötig?\n\nMusterantwort: Wenn Daten zu einem Angebot außerhalb des lokalen Netzwerks übertragen\noder von dort abgerufen werden sollen.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    },
+    {
+      "id": 2,
+      "title": "LAN, WLAN und Netzwerkkabel",
+      "text": "Lernabschnitt 2: LAN, WLAN und Netzwerkkabel\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nGeräte können auf verschiedene Weise mit einem lokalen Netzwerk verbunden\nwerden. LAN bezeichnet das lokale Netzwerk; im Alltag meint man mit einer\nLAN-Verbindung häufig eine Verbindung über Netzwerkkabel. WLAN bedeutet\ndrahtloses lokales Netzwerk. Bei WLAN werden die Daten ohne Netzwerkkabel\nzwischen den beteiligten Geräten übertragen. Beide Wege können Geräte in\ndemselben Heimnetzwerk verbinden.\n\nGrundbegriffe\nLAN: ein lokales Netzwerk, häufig über Kabel genutzt.\n\nWLAN: ein drahtloses lokales Netzwerk.\n\nNetzwerkkabel: ein Kabel, das Netzwerkgeräte direkt verbinden kann.\n\ndrahtlos: ohne Netzwerkkabel zwischen den Geräten.\n\nKabelverbindung: eine direkte Verbindung über ein geeignetes Kabel.\n\nHeimnetzwerk: ein lokales Netzwerk innerhalb einer Wohnung oder eines Hauses.\n\nSo hängen die Begriffe zusammen\nEin Schreibtischcomputer kann mit einem Netzwerkkabel verbunden sein. Ein\ntragbarer Computer kann stattdessen WLAN nutzen. Beide können dann grundsätzlich\nmit Geräten im selben lokalen Netz kommunizieren. Eine Kabelverbindung benötigt\neinen passenden Anschluss und ein Kabel. Eine WLAN-Verbindung benötigt dagegen\neine geeignete drahtlose Verbindung. Für die Grundlagen musst du dir keine\ntechnischen Einzelheiten der Funkübertragung merken. Entscheidend ist: Kabel oder\ndrahtlos beschreibt den Weg der Verbindung, lokal oder Internet beschreibt dagegen,\nwelcher Netzwerkbereich gemeint ist.\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 8,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „WLAN“ richtig? Kreuze genau ein\nKästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) eine direkte Verbindung über ein geeignetes Kabel"
+            },
+            {
+              "id": "B",
+              "label": "B) ein Kabel, das Netzwerkgeräte direkt verbinden kann"
+            },
+            {
+              "id": "C",
+              "label": "C) ein drahtloses lokales Netzwerk"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "C"
+          ],
+          "solution": "Richtig: C) ein drahtloses lokales Netzwerk\n\nBegründung: Das ist die im Text erklärte Bedeutung von WLAN."
+        },
+        {
+          "id": 9,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) WLAN verbindet Geräte ohne Netzwerkkabel."
+            },
+            {
+              "id": "B",
+              "label": "B) Ein Netzwerkkabel kann Geräte mit einem Netzwerk verbinden."
+            },
+            {
+              "id": "C",
+              "label": "C) WLAN ist eine andere Bezeichnung für eine gedruckte Datei."
+            },
+            {
+              "id": "D",
+              "label": "D) Eine Kabelverbindung ist grundsätzlich ohne jedes Kabel möglich."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "A",
+            "B"
+          ],
+          "solution": "Richtig sind: A) WLAN verbindet Geräte ohne Netzwerkkabel. / B) Ein Netzwerkkabel kann\nGeräte mit einem Netzwerk verbinden.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 10,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "LAN bedeutet: ein lokales Netzwerk, häufig über Kabel genutzt.",
+            "WLAN bedeutet: ohne Netzwerkkabel zwischen den Geräten.",
+            "Kabelverbindung bedeutet: eine direkte Verbindung über ein geeignetes Kabel.",
+            "drahtlos bedeutet: ein Kabel, das Netzwerkgeräte direkt verbinden kann."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: LAN bedeutet: ein lokales Netzwerk, häufig über Kabel genutzt.\n\n2. Falsch: WLAN bedeutet: ohne Netzwerkkabel zwischen den Geräten.\n\n3. Richtig: Kabelverbindung bedeutet: eine direkte Verbindung über ein geeignetes Kabel.\n\n4. Falsch: drahtlos bedeutet: ein Kabel, das Netzwerkgeräte direkt verbinden kann.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 11,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "LAN",
+              "label": "LAN"
+            },
+            {
+              "id": "WLAN",
+              "label": "WLAN"
+            },
+            {
+              "id": "Netzwerkkabel",
+              "label": "Netzwerkkabel"
+            },
+            {
+              "id": "drahtlos",
+              "label": "drahtlos"
+            },
+            {
+              "id": "Kabelverbindung",
+              "label": "Kabelverbindung"
+            },
+            {
+              "id": "Heimnetzwerk",
+              "label": "Heimnetzwerk"
+            }
+          ],
+          "items": [
+            "… - Begriff für: ein Kabel, das Netzwerkgeräte direkt verbinden kann",
+            "… - Begriff für: eine direkte Verbindung über ein geeignetes Kabel",
+            "… - Begriff für: ein drahtloses lokales Netzwerk",
+            "… - Begriff für: ein lokales Netzwerk innerhalb einer Wohnung oder eines Hauses"
+          ],
+          "answers": [
+            "Netzwerkkabel",
+            "Kabelverbindung",
+            "WLAN",
+            "Heimnetzwerk"
+          ],
+          "solution": "Einzutragen sind: 1. Netzwerkkabel; 2. Kabelverbindung; 3. WLAN; 4. Heimnetzwerk.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 12,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) ohne Netzwerkkabel zwischen den Geräten"
+            },
+            {
+              "id": "B",
+              "label": "B) ein lokales Netzwerk, häufig über Kabel genutzt"
+            },
+            {
+              "id": "C",
+              "label": "C) ein lokales Netzwerk innerhalb einer Wohnung oder eines Hauses"
+            },
+            {
+              "id": "D",
+              "label": "D) ein drahtloses lokales Netzwerk"
+            }
+          ],
+          "items": [
+            "LAN: …",
+            "WLAN: …",
+            "drahtlos: …",
+            "Heimnetzwerk: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: LAN - ein lokales Netzwerk, häufig über Kabel genutzt; WLAN - ein drahtloses\nlokales Netzwerk; drahtlos - ohne Netzwerkkabel zwischen den Geräten; Heimnetzwerk - ein lokales\nNetzwerk innerhalb einer Wohnung oder eines Hauses.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 13,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Erkläre den Unterschied zwischen LAN mit Kabel und WLAN. (3 Punkte)\n\nb) Nenne eine Situation für eine Kabel- und eine für eine WLAN-Verbindung. (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Erkläre den Unterschied zwischen LAN mit Kabel und WLAN.\n\nMusterantwort: Bei einer kabelgebundenen LAN-Verbindung ist ein Netzwerkkabel\nvorhanden; WLAN nutzt eine drahtlose Verbindung.\n\nb) Nenne eine Situation für eine Kabel- und eine für eine WLAN-Verbindung.\n\nMusterantwort: Zum Beispiel ein Schreibtisch-PC per Netzwerkkabel und ein tragbarer\nComputer per WLAN.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 14,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: Im Wohnzimmer soll ein feststehender PC per Kabel und ein Laptop ohne\nKabel verbunden werden.\n\na) Welche Verbindung nutzt der feststehende PC? (4 Punkte)\n\nb) Welche Verbindung nutzt der Laptop? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: Im Wohnzimmer soll ein feststehender PC per Kabel und ein Laptop ohne Kabel\nverbunden werden.\n\na) Welche Verbindung nutzt der feststehende PC?\n\nMusterantwort: Eine kabelgebundene LAN-Verbindung mit Netzwerkkabel.\n\nb) Welche Verbindung nutzt der Laptop?\n\nMusterantwort: WLAN, also ein drahtloses lokales Netzwerk.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    },
+    {
+      "id": 3,
+      "title": "Router und Switch",
+      "text": "Lernabschnitt 3: Router und Switch\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nIn Netzwerken übernehmen verschiedene Geräte bestimmte Aufgaben. Ein Router\nverbindet Netzwerke miteinander und kann den Zugang vom Heimnetzwerk zum\nInternet ermöglichen. Ein Switch verbindet mehrere Geräte innerhalb eines lokalen,\nkabelgebundenen Netzwerks. Router und Switch erfüllen deshalb verschiedene\nAufgaben, auch wenn beide mit Netzwerkverbindungen zu tun haben.\n\nGrundbegriffe\nRouter: ein Gerät zum Verbinden unterschiedlicher Netzwerke.\n\nSwitch: ein Gerät zum Verbinden mehrerer Geräte im lokalen Netzwerk.\n\nHeimnetz: das lokale Netzwerk zuhause.\n\nInternetzugang: die Verbindung des Heimnetzes mit dem Internet.\n\nNetzwerkgerät: ein Gerät mit einer Aufgabe innerhalb des Netzwerks.\n\nVerkabelung: das Verbinden von Netzwerkgeräten mit Kabeln.\n\nSo hängen die Begriffe zusammen\nEin Heimrouter kann die Verbindung des eigenen Netzes zum Internet herstellen.\nWenn im Arbeitszimmer mehrere Geräte über Netzwerkkabel miteinander verbunden\nwerden sollen, kann ein Switch zusätzliche Verbindungen zwischen diesen Geräten\nermöglichen. Ein Switch ist jedoch nicht einfach gleichbedeutend mit dem Internet.\nFür ein einfaches Heimnetzwerk solltest du dir merken, dass Router den Übergang\nzwischen Netzen herstellen und Switches Geräte innerhalb eines lokalen Netzes\nverbinden. Oft arbeiten verschiedene Netzwerkgeräte zusammen, damit alle\nverbundenen Computer sinnvoll kommunizieren können.\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 15,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „Heimnetz“ richtig? Kreuze genau ein\nKästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) das lokale Netzwerk zuhause"
+            },
+            {
+              "id": "B",
+              "label": "B) das Verbinden von Netzwerkgeräten mit Kabeln"
+            },
+            {
+              "id": "C",
+              "label": "C) die Verbindung des Heimnetzes mit dem Internet"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "A"
+          ],
+          "solution": "Richtig: A) das lokale Netzwerk zuhause\n\nBegründung: Das ist die im Text erklärte Bedeutung von Heimnetz."
+        },
+        {
+          "id": 16,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Ein Router kann niemals zwei Netzwerke verbinden."
+            },
+            {
+              "id": "B",
+              "label": "B) Ein Switch ist grundsätzlich das gleiche wie eine Bilddatei."
+            },
+            {
+              "id": "C",
+              "label": "C) Ein Switch verbindet Geräte innerhalb eines lokalen Netzwerks."
+            },
+            {
+              "id": "D",
+              "label": "D) Ein Router kann das Heimnetz mit dem Internet verbinden."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "C",
+            "D"
+          ],
+          "solution": "Richtig sind: C) Ein Switch verbindet Geräte innerhalb eines lokalen Netzwerks. / D) Ein\nRouter kann das Heimnetz mit dem Internet verbinden.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 17,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "Router bedeutet: ein Gerät zum Verbinden unterschiedlicher Netzwerke.",
+            "Switch bedeutet: die Verbindung des Heimnetzes mit dem Internet.",
+            "Netzwerkgerät bedeutet: ein Gerät mit einer Aufgabe innerhalb des Netzwerks.",
+            "Internetzugang bedeutet: das lokale Netzwerk zuhause."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: Router bedeutet: ein Gerät zum Verbinden unterschiedlicher Netzwerke.\n\n2. Falsch: Switch bedeutet: die Verbindung des Heimnetzes mit dem Internet.\n\n3. Richtig: Netzwerkgerät bedeutet: ein Gerät mit einer Aufgabe innerhalb des Netzwerks.\n\n4. Falsch: Internetzugang bedeutet: das lokale Netzwerk zuhause.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 18,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "Router",
+              "label": "Router"
+            },
+            {
+              "id": "Switch",
+              "label": "Switch"
+            },
+            {
+              "id": "Heimnetz",
+              "label": "Heimnetz"
+            },
+            {
+              "id": "Internetzugang",
+              "label": "Internetzugang"
+            },
+            {
+              "id": "Netzwerkgerät",
+              "label": "Netzwerkgerät"
+            },
+            {
+              "id": "Verkabelung",
+              "label": "Verkabelung"
+            }
+          ],
+          "items": [
+            "… - Begriff für: das lokale Netzwerk zuhause",
+            "… - Begriff für: ein Gerät mit einer Aufgabe innerhalb des Netzwerks",
+            "… - Begriff für: ein Gerät zum Verbinden mehrerer Geräte im lokalen Netzwerk",
+            "… - Begriff für: das Verbinden von Netzwerkgeräten mit Kabeln"
+          ],
+          "answers": [
+            "Heimnetz",
+            "Netzwerkgerät",
+            "Switch",
+            "Verkabelung"
+          ],
+          "solution": "Einzutragen sind: 1. Heimnetz; 2. Netzwerkgerät; 3. Switch; 4. Verkabelung.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 19,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) die Verbindung des Heimnetzes mit dem Internet"
+            },
+            {
+              "id": "B",
+              "label": "B) ein Gerät zum Verbinden unterschiedlicher Netzwerke"
+            },
+            {
+              "id": "C",
+              "label": "C) das Verbinden von Netzwerkgeräten mit Kabeln"
+            },
+            {
+              "id": "D",
+              "label": "D) ein Gerät zum Verbinden mehrerer Geräte im lokalen Netzwerk"
+            }
+          ],
+          "items": [
+            "Router: …",
+            "Switch: …",
+            "Internetzugang: …",
+            "Verkabelung: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: Router - ein Gerät zum Verbinden unterschiedlicher Netzwerke; Switch - ein Gerät\nzum Verbinden mehrerer Geräte im lokalen Netzwerk; Internetzugang - die Verbindung des\nHeimnetzes mit dem Internet; Verkabelung - das Verbinden von Netzwerkgeräten mit Kabeln.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 20,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Welche Aufgabe hat ein Router? (3 Punkte)\n\nb) Wofür wird ein Switch verwendet? (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Welche Aufgabe hat ein Router?\n\nMusterantwort: Ein Router verbindet Netzwerke und kann das Heimnetz mit dem Internet\nverbinden.\n\nb) Wofür wird ein Switch verwendet?\n\nMusterantwort: Mit einem Switch lassen sich mehrere Geräte in einem lokalen Netzwerk\nverbinden.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 21,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: Mehrere PCs sollen im gleichen Heimnetz miteinander verbunden sein.\nAußerdem wird Internetzugang benötigt.\n\na) Welches Gerät ist besonders für die Verbindung mehrerer lokaler Geräte zuständig? (4\nPunkte)\n\nb) Welches Gerät stellt den Übergang zum Internet her? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: Mehrere PCs sollen im gleichen Heimnetz miteinander verbunden sein.\nAußerdem wird Internetzugang benötigt.\n\na) Welches Gerät ist besonders für die Verbindung mehrerer lokaler Geräte zuständig?\n\nMusterantwort: Ein Switch kann mehrere Geräte innerhalb des lokalen Netzwerks verbinden.\n\nb) Welches Gerät stellt den Übergang zum Internet her?\n\nMusterantwort: Ein Router verbindet das Heimnetz mit anderen Netzwerken\nbeziehungsweise dem Internet.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    },
+    {
+      "id": 4,
+      "title": "IP-Adressen und Kommunikation",
+      "text": "Lernabschnitt 4: IP-Adressen und Kommunikation\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nDamit Geräte in einem Netzwerk Daten an das richtige Ziel schicken können,\nbenötigen sie erkennbare Adressen. Eine IP-Adresse ist eine solche Netzwerkadresse.\nSie hilft dabei, ein Gerät beziehungsweise einen Netzwerkanschluss bei der\nÜbertragung zu erreichen. Wenn ein Gerät Daten sendet, werden diese an ein\nbestimmtes Ziel weitergeleitet. Die IP-Adresse ist deshalb vergleichbar mit einer\nZielangabe im Netzwerk.\n\nGrundbegriffe\nIP-Adresse: eine Adresse für die Zuordnung eines Ziels im Netzwerk.\n\nAbsender: das Gerät, das Daten verschickt.\n\nEmpfänger: das Gerät, das Daten erhalten soll.\n\nDatenpaket: ein Teil der Daten, der im Netzwerk übertragen wird.\n\nÜbertragung: das Senden von Daten zwischen Geräten.\n\nZieladresse: die Angabe, an welches Ziel Daten gelangen sollen.\n\nSo hängen die Begriffe zusammen\nStell dir vor, ein Computer soll eine Information an einen anderen Computer schicken.\nDas sendende Gerät ist der Absender, das andere der Empfänger. Für die\nÜbertragung ist es hilfreich, das Ziel im Netzwerk eindeutig zu bestimmen. Genau\ndafür werden IP-Adressen verwendet. Die zu übertragenden Informationen werden in\nder Netzwerkkommunikation in Teile aufgeteilt, die Datenpakete genannt werden. Für\ndiese Einstiegsaufgaben musst du keine IP-Adressen berechnen. Du sollst nur erklären\nkönnen, warum Netzwerkadressen und die Unterscheidung zwischen Absender und\nEmpfänger sinnvoll sind.\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 22,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „Datenpaket“ richtig? Kreuze genau\nein Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) das Senden von Daten zwischen Geräten"
+            },
+            {
+              "id": "B",
+              "label": "B) eine Adresse für die Zuordnung eines Ziels im Netzwerk"
+            },
+            {
+              "id": "C",
+              "label": "C) ein Teil der Daten, der im Netzwerk übertragen wird"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "C"
+          ],
+          "solution": "Richtig: C) ein Teil der Daten, der im Netzwerk übertragen wird\n\nBegründung: Das ist die im Text erklärte Bedeutung von Datenpaket."
+        },
+        {
+          "id": 23,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Bei einer Übertragung gibt es einen Absender und einen Empfänger."
+            },
+            {
+              "id": "B",
+              "label": "B) Beim Datenaustausch muss grundsätzlich niemand wissen, welches Ziel gemeint ist."
+            },
+            {
+              "id": "C",
+              "label": "C) IP-Adressen helfen, Ziele in einem Netzwerk zuzuordnen."
+            },
+            {
+              "id": "D",
+              "label": "D) Eine IP-Adresse ist ausschließlich die Farbe des Netzwerkkabels."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "solution": "Richtig sind: A) Bei einer Übertragung gibt es einen Absender und einen Empfänger. / C)\nIP-Adressen helfen, Ziele in einem Netzwerk zuzuordnen.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 24,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "IP-Adresse bedeutet: eine Adresse für die Zuordnung eines Ziels im Netzwerk.",
+            "Absender bedeutet: ein Teil der Daten, der im Netzwerk übertragen wird.",
+            "Übertragung bedeutet: das Senden von Daten zwischen Geräten.",
+            "Datenpaket bedeutet: das Gerät, das Daten erhalten soll."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: IP-Adresse bedeutet: eine Adresse für die Zuordnung eines Ziels im Netzwerk.\n\n2. Falsch: Absender bedeutet: ein Teil der Daten, der im Netzwerk übertragen wird.\n\n3. Richtig: Übertragung bedeutet: das Senden von Daten zwischen Geräten.\n\n4. Falsch: Datenpaket bedeutet: das Gerät, das Daten erhalten soll.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 25,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "IP-Adresse",
+              "label": "IP-Adresse"
+            },
+            {
+              "id": "Absender",
+              "label": "Absender"
+            },
+            {
+              "id": "Empfänger",
+              "label": "Empfänger"
+            },
+            {
+              "id": "Datenpaket",
+              "label": "Datenpaket"
+            },
+            {
+              "id": "Übertragung",
+              "label": "Übertragung"
+            },
+            {
+              "id": "Zieladresse",
+              "label": "Zieladresse"
+            }
+          ],
+          "items": [
+            "… - Begriff für: das Gerät, das Daten erhalten soll",
+            "… - Begriff für: das Senden von Daten zwischen Geräten",
+            "… - Begriff für: das Gerät, das Daten verschickt",
+            "… - Begriff für: die Angabe, an welches Ziel Daten gelangen sollen"
+          ],
+          "answers": [
+            "Empfänger",
+            "Übertragung",
+            "Absender",
+            "Zieladresse"
+          ],
+          "solution": "Einzutragen sind: 1. Empfänger; 2. Übertragung; 3. Absender; 4. Zieladresse.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 26,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) ein Teil der Daten, der im Netzwerk übertragen wird"
+            },
+            {
+              "id": "B",
+              "label": "B) eine Adresse für die Zuordnung eines Ziels im Netzwerk"
+            },
+            {
+              "id": "C",
+              "label": "C) die Angabe, an welches Ziel Daten gelangen sollen"
+            },
+            {
+              "id": "D",
+              "label": "D) das Gerät, das Daten verschickt"
+            }
+          ],
+          "items": [
+            "IP-Adresse: …",
+            "Absender: …",
+            "Datenpaket: …",
+            "Zieladresse: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: IP-Adresse - eine Adresse für die Zuordnung eines Ziels im Netzwerk; Absender -\ndas Gerät, das Daten verschickt; Datenpaket - ein Teil der Daten, der im Netzwerk übertragen wird;\nZieladresse - die Angabe, an welches Ziel Daten gelangen sollen.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 27,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Warum gibt es IP-Adressen? (3 Punkte)\n\nb) Was ist der Unterschied zwischen Absender und Empfänger? (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Warum gibt es IP-Adressen?\n\nMusterantwort: Sie helfen, ein Ziel im Netzwerk zuzuordnen und Daten an das richtige Gerät\nzu schicken.\n\nb) Was ist der Unterschied zwischen Absender und Empfänger?\n\nMusterantwort: Der Absender schickt Daten, der Empfänger soll sie erhalten.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 28,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: Computer A sendet eine Information über ein Netzwerk an Computer B.\n\na) Welcher Computer ist Absender, welcher Empfänger? (4 Punkte)\n\nb) Wozu ist eine Zieladresse hilfreich? (4 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: Computer A sendet eine Information über ein Netzwerk an Computer B.\n\na) Welcher Computer ist Absender, welcher Empfänger?\n\nMusterantwort: A ist Absender und B ist Empfänger.\n\nb) Wozu ist eine Zieladresse hilfreich?\n\nMusterantwort: Damit die Daten dem richtigen Zielgerät im Netzwerk zugeordnet werden\nkönnen.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    },
+    {
+      "id": 5,
+      "title": "Ein einfaches Heimnetzwerk",
+      "text": "Lernabschnitt 5: Ein einfaches Heimnetzwerk\nErklärungstext - sorgfältig lesen (Richtwert: 12 Minuten)\n\nEin Heimnetzwerk besteht aus Geräten in einer Wohnung oder einem Haus, die\nmiteinander verbunden sind. Häufig verbindet ein Router das lokale Netzwerk mit\ndem Internet. Manche Geräte nutzen WLAN, andere ein Netzwerkkabel. Ein Switch\nkann mehrere kabelgebundene Geräte verbinden. Für die Kommunikation müssen die\nbeteiligten Geräte mit dem Netzwerk verbunden und als Ziele erreichbar sein.\n\nGrundbegriffe\nHeimnetzwerk: ein lokales Netzwerk zuhause.\n\nRouter: ein Gerät zum Verbinden des Heimnetzes mit anderen Netzwerken.\n\nWLAN-Gerät: ein Gerät, das drahtlos am Heimnetz teilnimmt.\n\nKabelgerät: ein Gerät, das über Netzwerkkabel verbunden ist.\n\nSwitch: ein Gerät zur Verbindung mehrerer lokaler Kabelgeräte.\n\nKommunikation: das Übertragen von Daten zwischen verbundenen Geräten.\n\nSo hängen die Begriffe zusammen\nStell dir ein Heimnetz mit einem Router, einem Laptop und einem PC vor. Der Laptop\nkann über WLAN verbunden sein, der PC über ein Kabel. Beide sind dann Teilnehmer\neines lokalen Netzwerks. Der Router kann zusätzlich einen Zugang zum Internet\nbereitstellen. Das lokale Netz und der Internetzugang bleiben gedanklich zwei\nunterschiedliche Dinge. Fällt die Internetverbindung weg, muss das nicht automatisch\nbedeuten, dass alle lokalen Verbindungen verschwinden. Zeichne dir gedanklich die\nVerbindungen: Welche Geräte hängen im Heimnetz, und welche Verbindung führt aus\ndem Heimnetz hinaus?\n\nWichtig für die Aufgaben\nAlle Antworten zu den folgenden sieben Aufgaben stehen in den Erklärungen auf dieser und\ngegebenenfalls vorherigen Textseiten. Du kannst die Texte bei Bedarf erneut lesen. Die Aufgaben\nbeginnen bewusst auf einer neuen Seite.",
+      "questions": [
+        {
+          "id": 29,
+          "points": 2,
+          "kind": "single",
+          "prompt": "Eine Antwort ist richtig. Welche Aussage beschreibt „Switch“ richtig? Kreuze genau ein\nKästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) ein Gerät zum Verbinden des Heimnetzes mit anderen Netzwerken"
+            },
+            {
+              "id": "B",
+              "label": "B) ein Gerät zur Verbindung mehrerer lokaler Kabelgeräte"
+            },
+            {
+              "id": "C",
+              "label": "C) das Übertragen von Daten zwischen verbundenen Geräten"
+            }
+          ],
+          "items": [],
+          "answers": [
+            "B"
+          ],
+          "solution": "Richtig: B) ein Gerät zur Verbindung mehrerer lokaler Kabelgeräte\n\nBegründung: Das ist die im Text erklärte Bedeutung von Switch."
+        },
+        {
+          "id": 30,
+          "points": 4,
+          "kind": "multi",
+          "prompt": "Zwei Antworten sind richtig. Kreuze genau zwei Kästchen an.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) Ein Laptop kann über WLAN am Heimnetz teilnehmen."
+            },
+            {
+              "id": "B",
+              "label": "B) Ein Gerät mit Netzwerkkabel kann niemals Teil des Heimnetzes sein."
+            },
+            {
+              "id": "C",
+              "label": "C) Ein Router kann den Internetzugang bereitstellen."
+            },
+            {
+              "id": "D",
+              "label": "D) Ein Heimnetzwerk besteht immer nur aus genau einem Gerät."
+            }
+          ],
+          "items": [],
+          "answers": [
+            "A",
+            "C"
+          ],
+          "solution": "Richtig sind: A) Ein Laptop kann über WLAN am Heimnetz teilnehmen. / C) Ein Router kann\nden Internetzugang bereitstellen.\n\nBewertung: Je richtig gesetztem Kreuz 2 Punkte. Für jedes zusätzliche falsche Kreuz 1 Punkt Abzug;\nmindestens 0 Punkte. Die zwei richtigen Antworten sind ausdrücklich im Text erklärt."
+        },
+        {
+          "id": 31,
+          "points": 4,
+          "kind": "tf",
+          "prompt": "Richtig oder falsch? Kreuze bei jeder Aussage genau ein Kästchen an.",
+          "options": [
+            {
+              "id": "Richtig",
+              "label": "Richtig"
+            },
+            {
+              "id": "Falsch",
+              "label": "Falsch"
+            }
+          ],
+          "items": [
+            "Heimnetzwerk bedeutet: ein lokales Netzwerk zuhause.",
+            "Router bedeutet: ein Gerät, das über Netzwerkkabel verbunden ist.",
+            "Switch bedeutet: ein Gerät zur Verbindung mehrerer lokaler Kabelgeräte.",
+            "Kabelgerät bedeutet: ein Gerät, das drahtlos am Heimnetz teilnimmt."
+          ],
+          "answers": [
+            "Richtig",
+            "Falsch",
+            "Richtig",
+            "Falsch"
+          ],
+          "solution": "1. Richtig: Heimnetzwerk bedeutet: ein lokales Netzwerk zuhause.\n\n2. Falsch: Router bedeutet: ein Gerät, das über Netzwerkkabel verbunden ist.\n\n3. Richtig: Switch bedeutet: ein Gerät zur Verbindung mehrerer lokaler Kabelgeräte.\n\n4. Falsch: Kabelgerät bedeutet: ein Gerät, das drahtlos am Heimnetz teilnimmt.\n\nBewertung: je richtige Zuordnung 1 Punkt. Die falschen Aussagen vertauschen oder verfälschen die\nim Text erläuterten Begriffe."
+        },
+        {
+          "id": 32,
+          "points": 4,
+          "kind": "gap",
+          "prompt": "Setze den passenden Begriff in jede Lücke. Jeder Begriff aus der Wortliste darf höchstens\neinmal verwendet werden. Zwei Wörter bleiben übrig.",
+          "options": [
+            {
+              "id": "Heimnetzwerk",
+              "label": "Heimnetzwerk"
+            },
+            {
+              "id": "Router",
+              "label": "Router"
+            },
+            {
+              "id": "WLAN-Gerät",
+              "label": "WLAN-Gerät"
+            },
+            {
+              "id": "Kabelgerät",
+              "label": "Kabelgerät"
+            },
+            {
+              "id": "Switch",
+              "label": "Switch"
+            },
+            {
+              "id": "Kommunikation",
+              "label": "Kommunikation"
+            }
+          ],
+          "items": [
+            "… - Begriff für: ein Gerät, das drahtlos am Heimnetz teilnimmt",
+            "… - Begriff für: ein Gerät zur Verbindung mehrerer lokaler Kabelgeräte",
+            "… - Begriff für: ein Gerät zum Verbinden des Heimnetzes mit anderen Netzwerken",
+            "… - Begriff für: das Übertragen von Daten zwischen verbundenen Geräten"
+          ],
+          "answers": [
+            "WLAN-Gerät",
+            "Switch",
+            "Router",
+            "Kommunikation"
+          ],
+          "solution": "Einzutragen sind: 1. WLAN-Gerät; 2. Switch; 3. Router; 4. Kommunikation.\n\nBewertung: 1 Punkt pro richtigem Begriff. Zwei Begriffe aus der Wortliste werden nicht eingesetzt."
+        },
+        {
+          "id": 33,
+          "points": 4,
+          "kind": "match",
+          "prompt": "Ordne jeder Bezeichnung 1-4 die richtige Erklärung A-D zu. Schreibe jeweils einen\nBuchstaben in die Lücke.",
+          "options": [
+            {
+              "id": "A",
+              "label": "A) ein Gerät, das über Netzwerkkabel verbunden ist"
+            },
+            {
+              "id": "B",
+              "label": "B) ein lokales Netzwerk zuhause"
+            },
+            {
+              "id": "C",
+              "label": "C) das Übertragen von Daten zwischen verbundenen Geräten"
+            },
+            {
+              "id": "D",
+              "label": "D) ein Gerät zum Verbinden des Heimnetzes mit anderen Netzwerken"
+            }
+          ],
+          "items": [
+            "Heimnetzwerk: …",
+            "Router: …",
+            "Kabelgerät: …",
+            "Kommunikation: …"
+          ],
+          "answers": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "solution": "Zuordnung: 1 → B; 2 → D; 3 → A; 4 → C.\n\nAusgeschrieben: Heimnetzwerk - ein lokales Netzwerk zuhause; Router - ein Gerät zum Verbinden\ndes Heimnetzes mit anderen Netzwerken; Kabelgerät - ein Gerät, das über Netzwerkkabel\nverbunden ist; Kommunikation - das Übertragen von Daten zwischen verbundenen Geräten.\n\nBewertung: je richtige Zuordnung 1 Punkt."
+        },
+        {
+          "id": 34,
+          "points": 6,
+          "kind": "open",
+          "prompt": "Antworte in eigenen Worten. Bearbeite a) und b).\n\na) Beschreibe den Aufbau eines einfachen Heimnetzwerks. (3 Punkte)\n\nb) Warum sind Heimnetzwerk und Internetzugang nicht dasselbe? (3 Punkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "a) Beschreibe den Aufbau eines einfachen Heimnetzwerks.\n\nMusterantwort: Zum Beispiel ein Router, ein PC per Netzwerkkabel und ein Laptop per\nWLAN; alle gehören zum lokalen Netzwerk.\n\nb) Warum sind Heimnetzwerk und Internetzugang nicht dasselbe?\n\nMusterantwort: Das Heimnetz verbindet lokale Geräte; der Internetzugang verbindet dieses\nNetz mit weiteren Netzen.\n\nBewertung: je 3 Punkte für eine fachlich vollständige Erklärung; 1-2 Punkte bei teilweise richtiger\nAntwort. Sinngleiche eigene Formulierungen zählen."
+        },
+        {
+          "id": 35,
+          "points": 8,
+          "kind": "open",
+          "prompt": "Alltagssituation: In einer Wohnung sind ein Laptop per WLAN und ein PC per Kabel mit dem\nRouter verbunden.\n\na) Welche zwei Verbindungsarten kommen hier vor? (4 Punkte)\n\nb) Was ist der Unterschied zwischen der lokalen Verbindung und dem Internetzugang? (4\nPunkte)",
+          "options": [],
+          "items": [
+            "Antwort a)",
+            "Antwort b)"
+          ],
+          "answers": [],
+          "solution": "Situation: In einer Wohnung sind ein Laptop per WLAN und ein PC per Kabel mit dem\nRouter verbunden.\n\na) Welche zwei Verbindungsarten kommen hier vor?\n\nMusterantwort: WLAN beim Laptop und Netzwerkkabel beim PC.\n\nb) Was ist der Unterschied zwischen der lokalen Verbindung und dem Internetzugang?\n\nMusterantwort: Lokal können die Geräte im Heimnetz kommunizieren; über den Router kann\ndas Netz zusätzlich das Internet erreichen.\n\nBewertung: je 4 Punkte für die richtige Zuordnung und eine passende Erklärung; je nach\nVollständigkeit 1-3 Teilpunkte. Sinngleiche Lösungen und ebenfalls im Erklärungstext genannte\npassende Beispiele sind zulässig."
+        }
+      ],
+      "math": []
+    }
+  ]
+}
